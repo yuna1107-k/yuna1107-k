@@ -125,6 +125,24 @@
  ],
  "recent": [
   {
+   "uri": "spotify:album:09htwQsJSoCyo1aelVuXQI",
+   "type": "album",
+   "name": "Crack Up!!!!",
+   "url": "https://open.spotify.com/album/09htwQsJSoCyo1aelVuXQI",
+   "image": "https://i.scdn.co/image/ab67616d00001e02036368743324841509eee6f0",
+   "subtitle": "ROF-MAO",
+   "playedAt": "2026-11-29T01:43:29.242Z"
+  },
+  {
+   "uri": "spotify:album:1Byoi2JlZZiXMUmta12xC7",
+   "type": "single",
+   "name": "「謳おう」EP",
+   "url": "https://open.spotify.com/album/1Byoi2JlZZiXMUmta12xC7",
+   "image": "https://i.scdn.co/image/ab67616d00001e02ec7d13e8905ea44c4d458b25",
+   "subtitle": "YUZU",
+   "playedAt": "2026-11-28T12:57:48.446Z"
+  },
+  {
    "uri": "spotify:album:1mRV0W5pl90POtis9MJOs3",
    "type": "single",
    "name": "夢泳少女",
@@ -285,24 +303,6 @@
    "image": "https://i.scdn.co/image/ab67616d00001e02dc3ec5dfe90f56b95893b16c",
    "subtitle": "",
    "playedAt": "2026-10-29T05:51:23.661Z"
-  },
-  {
-   "uri": "spotify:playlist:7s95aynefYGHWChviRqytS",
-   "type": "playlist",
-   "name": "2026.10.",
-   "url": "https://open.spotify.com/playlist/7s95aynefYGHWChviRqytS",
-   "image": "https://mosaic.scdn.co/300/ab67616d00001e024c5fbc140ca7885b0e21e3b5ab67616d00001e0259285a052a74d7cd48ea8d22ab67616d00001e02b75756b0d41bbb317e610453ab67616d00001e02dabda3186be969dbdd218d98",
-   "subtitle": "yuna1107",
-   "playedAt": "2026-10-28T09:46:33.694Z"
-  },
-  {
-   "uri": "spotify:artist:1I24D95GZP1Nr9hVsiOLmw",
-   "type": "artist",
-   "name": "こはならむ",
-   "url": "https://open.spotify.com/artist/1I24D95GZP1Nr9hVsiOLmw",
-   "image": "https://i.scdn.co/image/ab676161000051748e845ff0d9a9fac632f423d0",
-   "subtitle": "",
-   "playedAt": "2026-10-27T11:14:43.947Z"
   }
  ],
  "playlists": [
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-11-29",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-11-30",
    "count": 0,
@@ -2425,7 +2419,7 @@
   {
    "date": "2026-11-21",
    "count": 10,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-22",
@@ -2459,9 +2453,14 @@
   },
   {
    "date": "2026-11-28",
-   "count": 2,
+   "count": 5,
+   "level": 1
+  },
+  {
+   "date": "2026-11-29",
+   "count": 10,
    "level": 1
   }
  ],
- "updatedAt": "2026-11-28T03:07:28.626Z"
+ "updatedAt": "2026-11-29T01:53:16.526Z"
 }
