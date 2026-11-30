@@ -125,6 +125,24 @@
  ],
  "recent": [
   {
+   "uri": "spotify:album:1Adwn9lUqgiHayTBxUIuYo",
+   "type": "album",
+   "name": "My Little Pomodoro (Lofi)",
+   "url": "https://open.spotify.com/album/1Adwn9lUqgiHayTBxUIuYo",
+   "image": "https://i.scdn.co/image/ab67616d00001e02289f233be79c54c84f219fdf",
+   "subtitle": "My Little Pomodoro",
+   "playedAt": "2026-11-29T16:19:41.699Z"
+  },
+  {
+   "uri": "spotify:playlist:4SdYZMNNlXQjSKQoMivQ6e",
+   "type": "playlist",
+   "name": "死にたい時に聞くボカロ🫧",
+   "url": "https://open.spotify.com/playlist/4SdYZMNNlXQjSKQoMivQ6e",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84728437af7889c1b8bf00e969",
+   "subtitle": "𝒞𝒰ℛ𝒮ℰ𝒟 𝒜𝒞𝒞𝒪𝒰𝒩𝒯 ‪𓆩✧︎𓆪",
+   "playedAt": "2026-11-29T10:52:49.324Z"
+  },
+  {
    "uri": "spotify:album:09htwQsJSoCyo1aelVuXQI",
    "type": "album",
    "name": "Crack Up!!!!",
@@ -285,24 +303,6 @@
    "image": "https://i.scdn.co/image/ab67616d00001e02ff58503d08385cfc7fb7fba5",
    "subtitle": "esoragoto",
    "playedAt": "2026-10-30T06:23:52.630Z"
-  },
-  {
-   "uri": "spotify:album:4u7IH0ZUYJmpsNXpJAHyjL",
-   "type": "single",
-   "name": "春霞",
-   "url": "https://open.spotify.com/album/4u7IH0ZUYJmpsNXpJAHyjL",
-   "image": "https://i.scdn.co/image/ab67616d00001e024899fb25bb704c0f44a42f28",
-   "subtitle": "CONA",
-   "playedAt": "2026-10-30T01:22:57.184Z"
-  },
-  {
-   "uri": "spotify:artist:3dhJkoqrrOdQVpJ98e15iz",
-   "type": "artist",
-   "name": "Bank of Innovation, Inc.",
-   "url": "https://open.spotify.com/artist/3dhJkoqrrOdQVpJ98e15iz",
-   "image": "https://i.scdn.co/image/ab67616d00001e02dc3ec5dfe90f56b95893b16c",
-   "subtitle": "",
-   "playedAt": "2026-10-29T05:51:23.661Z"
   }
  ],
  "playlists": [
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-11-30",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-01",
    "count": 0,
@@ -2419,7 +2413,7 @@
   {
    "date": "2026-11-21",
    "count": 10,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-11-22",
@@ -2458,9 +2452,14 @@
   },
   {
    "date": "2026-11-29",
-   "count": 10,
+   "count": 55,
+   "level": 4
+  },
+  {
+   "date": "2026-11-30",
+   "count": 9,
    "level": 1
   }
  ],
- "updatedAt": "2026-11-29T01:53:16.526Z"
+ "updatedAt": "2026-11-30T02:29:17.379Z"
 }
