@@ -26,19 +26,19 @@
    "image": "https://i.scdn.co/image/ab67616100005174a98d63c5eaec3ec526556378"
   },
   {
-   "name": "STUDY WITH MIKU",
-   "url": "https://open.spotify.com/artist/46j7YE7YDwC1zb7RnoyLiV",
-   "image": "https://i.scdn.co/image/ab67616d00001e027ea8fc5b4965afa1ec80aa94"
-  },
-  {
    "name": "*Luna",
    "url": "https://open.spotify.com/artist/4vwJe968gHHZzL0or0gSZA",
    "image": "https://i.scdn.co/image/ab676161000051744fa0e60615042c12a05a07ab"
   },
   {
-   "name": "Hoshimachi Suisei",
-   "url": "https://open.spotify.com/artist/726WiFmWkohzodUxK3XjHX",
-   "image": "https://i.scdn.co/image/ab67616100005174de6b03e1ce3f4d3427e8cdf9"
+   "name": "STUDY WITH MIKU",
+   "url": "https://open.spotify.com/artist/46j7YE7YDwC1zb7RnoyLiV",
+   "image": "https://i.scdn.co/image/ab67616d00001e027ea8fc5b4965afa1ec80aa94"
+  },
+  {
+   "name": "Rokudenashi",
+   "url": "https://open.spotify.com/artist/4kpQdAU7yPjqtiJsFcBTBb",
+   "image": "https://i.scdn.co/image/ab6761610000517414043c4068014df671543a02"
   },
   {
    "name": "Leo/need",
@@ -46,9 +46,9 @@
    "image": "https://i.scdn.co/image/ab67616d00001e02c63e9f758f4e8eceadabc3f0"
   },
   {
-   "name": "Rokudenashi",
-   "url": "https://open.spotify.com/artist/4kpQdAU7yPjqtiJsFcBTBb",
-   "image": "https://i.scdn.co/image/ab6761610000517414043c4068014df671543a02"
+   "name": "Hoshimachi Suisei",
+   "url": "https://open.spotify.com/artist/726WiFmWkohzodUxK3XjHX",
+   "image": "https://i.scdn.co/image/ab67616100005174de6b03e1ce3f4d3427e8cdf9"
   }
  ],
  "tracks": [
@@ -60,11 +60,11 @@
    "image": "https://i.scdn.co/image/ab67616d000048516faeb9a38b4cbfbf7d899b8b"
   },
   {
-   "name": "生きていたんだよな",
-   "url": "https://open.spotify.com/track/69jrtjVjyzRyPCDg0dHYCX",
-   "artists": "Aimyon",
-   "album": "青春のエキサイトメント",
-   "image": "https://i.scdn.co/image/ab67616d0000485133c05e1d08fec494a30bd240"
+   "name": "/SLASH",
+   "url": "https://open.spotify.com/track/1ks9rR9DEVh15kcghIX65I",
+   "artists": "ROF-MAO",
+   "album": "/SLASH",
+   "image": "https://i.scdn.co/image/ab67616d00004851e3c64dc83fa99f89734129d4"
   },
   {
    "name": "幸福刑 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&MEIKO)",
@@ -74,25 +74,18 @@
    "image": "https://i.scdn.co/image/ab67616d000048510c2882dd6e63fa25a1f1678b"
   },
   {
-   "name": "/SLASH",
-   "url": "https://open.spotify.com/track/1ks9rR9DEVh15kcghIX65I",
+   "name": "生きていたんだよな",
+   "url": "https://open.spotify.com/track/69jrtjVjyzRyPCDg0dHYCX",
+   "artists": "Aimyon",
+   "album": "青春のエキサイトメント",
+   "image": "https://i.scdn.co/image/ab67616d0000485133c05e1d08fec494a30bd240"
+  },
+  {
+   "name": "New street, New world",
+   "url": "https://open.spotify.com/track/5R3MUJ1BndUocdbaDd6UDm",
    "artists": "ROF-MAO",
-   "album": "/SLASH",
-   "image": "https://i.scdn.co/image/ab67616d00004851e3c64dc83fa99f89734129d4"
-  },
-  {
-   "name": "酸欠少女",
-   "url": "https://open.spotify.com/track/2RZXA7qGu9Ei3iNpKhv4TP",
-   "artists": "Sayuri",
-   "album": "酸欠少女",
-   "image": "https://i.scdn.co/image/ab67616d00004851fbef4bb6c909795b8f8aab58"
-  },
-  {
-   "name": "Creep",
-   "url": "https://open.spotify.com/track/0coLLkU3xh2fEoYFs4ai6Q",
-   "artists": "TOGENASHI TOGEARI",
-   "album": "Let's give them the pinky finger",
-   "image": "https://i.scdn.co/image/ab67616d000048516b080a6d3c7e58247fadf449"
+   "album": "Crack Up!!!!",
+   "image": "https://i.scdn.co/image/ab67616d00004851036368743324841509eee6f0"
   },
   {
    "name": "贖罪",
@@ -109,21 +102,37 @@
    "image": "https://i.scdn.co/image/ab67616d0000485173637d757f7618d78b7aa933"
   },
   {
+   "name": "酸欠少女",
+   "url": "https://open.spotify.com/track/2RZXA7qGu9Ei3iNpKhv4TP",
+   "artists": "Sayuri",
+   "album": "酸欠少女",
+   "image": "https://i.scdn.co/image/ab67616d00004851fbef4bb6c909795b8f8aab58"
+  },
+  {
+   "name": "Creep",
+   "url": "https://open.spotify.com/track/0coLLkU3xh2fEoYFs4ai6Q",
+   "artists": "TOGENASHI TOGEARI",
+   "album": "Let's give them the pinky finger",
+   "image": "https://i.scdn.co/image/ab67616d000048516b080a6d3c7e58247fadf449"
+  },
+  {
    "name": "わたしのアール",
    "url": "https://open.spotify.com/track/6FcvYpbnbVqXKRd3Kl9AvC",
    "artists": "WADATAKEAKI KurageP",
    "album": "わたしの未成年観測",
    "image": "https://i.scdn.co/image/ab67616d00004851838599bf66f74d68baa3e183"
-  },
-  {
-   "name": "たぶん人生はバグだらけ",
-   "url": "https://open.spotify.com/track/0IGcerMUUScgG4BWrbm2bx",
-   "artists": "あおぎり高校, 栗駒こまる, 千代浦蝶美, 我部りえる, エトラ, ぷわぷわぽぷら",
-   "album": "あおバム",
-   "image": "https://i.scdn.co/image/ab67616d000048516ffd123b699018319d1f1205"
   }
  ],
  "recent": [
+  {
+   "uri": "spotify:artist:4a586LVXgHKQax8Ecy4zWS",
+   "type": "artist",
+   "name": "My Little Pomodoro",
+   "url": "https://open.spotify.com/artist/4a586LVXgHKQax8Ecy4zWS",
+   "image": "https://i.scdn.co/image/ab67616d00001e0233a03c8616ea92a97dbbe82a",
+   "subtitle": "",
+   "playedAt": "2026-11-30T07:44:23.887Z"
+  },
   {
    "uri": "spotify:album:1Adwn9lUqgiHayTBxUIuYo",
    "type": "album",
@@ -131,14 +140,14 @@
    "url": "https://open.spotify.com/album/1Adwn9lUqgiHayTBxUIuYo",
    "image": "https://i.scdn.co/image/ab67616d00001e02289f233be79c54c84f219fdf",
    "subtitle": "My Little Pomodoro",
-   "playedAt": "2026-11-29T16:19:41.699Z"
+   "playedAt": "2026-11-30T07:05:19.104Z"
   },
   {
    "uri": "spotify:playlist:4SdYZMNNlXQjSKQoMivQ6e",
    "type": "playlist",
    "name": "死にたい時に聞くボカロ🫧",
    "url": "https://open.spotify.com/playlist/4SdYZMNNlXQjSKQoMivQ6e",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84728437af7889c1b8bf00e969",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c728437af7889c1b8bf00e969",
    "subtitle": "𝒞𝒰ℛ𝒮ℰ𝒟 𝒜𝒞𝒞𝒪𝒰𝒩𝒯 ‪𓆩✧︎𓆪",
    "playedAt": "2026-11-29T10:52:49.324Z"
   },
@@ -294,15 +303,6 @@
    "image": "https://mosaic.scdn.co/300/ab67616d00001e0203131cb44d03b2fb3a5ba974ab67616d00001e0266bcc4d2089c8fa85514d386ab67616d00001e02775e8184725e0fb89337dd9aab67616d00001e02e181ac171ce5358285a74536",
    "subtitle": "yuna1107",
    "playedAt": "2026-10-30T14:26:32.158Z"
-  },
-  {
-   "uri": "spotify:album:3tp1pW5EKYNzbMckLv1E3y",
-   "type": "single",
-   "name": "Memories #1",
-   "url": "https://open.spotify.com/album/3tp1pW5EKYNzbMckLv1E3y",
-   "image": "https://i.scdn.co/image/ab67616d00001e02ff58503d08385cfc7fb7fba5",
-   "subtitle": "esoragoto",
-   "playedAt": "2026-10-30T06:23:52.630Z"
   }
  ],
  "playlists": [
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-01",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-02",
    "count": 0,
@@ -2438,7 +2432,7 @@
   {
    "date": "2026-11-26",
    "count": 51,
-   "level": 4
+   "level": 3
   },
   {
    "date": "2026-11-27",
@@ -2457,9 +2451,14 @@
   },
   {
    "date": "2026-11-30",
-   "count": 9,
+   "count": 72,
+   "level": 4
+  },
+  {
+   "date": "2026-12-01",
+   "count": 5,
    "level": 1
   }
  ],
- "updatedAt": "2026-11-30T02:29:17.379Z"
+ "updatedAt": "2026-12-01T09:45:06.639Z"
 }
