@@ -67,6 +67,13 @@
    "image": "https://i.scdn.co/image/ab67616d00004851e3c64dc83fa99f89734129d4"
   },
   {
+   "name": "幸福刑 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&MEIKO)",
+   "url": "https://open.spotify.com/track/49yCnmyR33GiVZrNDVbHZk",
+   "artists": "25時、ナイトコードで。",
+   "album": "その絵の名前は/幸福刑",
+   "image": "https://i.scdn.co/image/ab67616d000048510c2882dd6e63fa25a1f1678b"
+  },
+  {
    "name": "New street, New world",
    "url": "https://open.spotify.com/track/5R3MUJ1BndUocdbaDd6UDm",
    "artists": "ROF-MAO",
@@ -81,11 +88,11 @@
    "image": "https://i.scdn.co/image/ab67616d0000485133c05e1d08fec494a30bd240"
   },
   {
-   "name": "幸福刑 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&MEIKO)",
-   "url": "https://open.spotify.com/track/49yCnmyR33GiVZrNDVbHZk",
-   "artists": "25時、ナイトコードで。",
-   "album": "その絵の名前は/幸福刑",
-   "image": "https://i.scdn.co/image/ab67616d000048510c2882dd6e63fa25a1f1678b"
+   "name": "Flyer!",
+   "url": "https://open.spotify.com/track/08kZmlYtb5wU0C6kqk2LSR",
+   "artists": "Chinozo",
+   "album": "The Hollows",
+   "image": "https://i.scdn.co/image/ab67616d000048515473166b9161a67d5791abb2"
   },
   {
    "name": "贖罪",
@@ -95,13 +102,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048512c95a0737cc2ff7e5f60b631"
   },
   {
-   "name": "Creep",
-   "url": "https://open.spotify.com/track/0coLLkU3xh2fEoYFs4ai6Q",
-   "artists": "TOGENASHI TOGEARI",
-   "album": "Let's give them the pinky finger",
-   "image": "https://i.scdn.co/image/ab67616d000048516b080a6d3c7e58247fadf449"
-  },
-  {
    "name": "If there is not such a life",
    "url": "https://open.spotify.com/track/6DyZR5AePalnv39OzWgPUr",
    "artists": "Tsukuyomi",
@@ -109,21 +109,30 @@
    "image": "https://i.scdn.co/image/ab67616d0000485173637d757f7618d78b7aa933"
   },
   {
-   "name": "わたしのアール",
-   "url": "https://open.spotify.com/track/6FcvYpbnbVqXKRd3Kl9AvC",
-   "artists": "WADATAKEAKI KurageP",
-   "album": "わたしの未成年観測",
-   "image": "https://i.scdn.co/image/ab67616d00004851838599bf66f74d68baa3e183"
+   "name": "Shojo Rei",
+   "url": "https://open.spotify.com/track/7gEH5vQK5u2vAUpEUF5IJM",
+   "artists": "Mikito P",
+   "album": "Shojo Rei",
+   "image": "https://i.scdn.co/image/ab67616d000048512df3388054d84b35084739eb"
   },
   {
-   "name": "酸欠少女",
-   "url": "https://open.spotify.com/track/2RZXA7qGu9Ei3iNpKhv4TP",
-   "artists": "Sayuri",
-   "album": "酸欠少女",
-   "image": "https://i.scdn.co/image/ab67616d00004851fbef4bb6c909795b8f8aab58"
+   "name": "たぶん人生はバグだらけ",
+   "url": "https://open.spotify.com/track/0IGcerMUUScgG4BWrbm2bx",
+   "artists": "あおぎり高校, 栗駒こまる, 千代浦蝶美, 我部りえる, エトラ, ぷわぷわぽぷら",
+   "album": "あおバム",
+   "image": "https://i.scdn.co/image/ab67616d000048516ffd123b699018319d1f1205"
   }
  ],
  "recent": [
+  {
+   "uri": "spotify:artist:1VMXuPyhNldYomz8ojLKP7",
+   "type": "artist",
+   "name": "25時、ナイトコードで。",
+   "url": "https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7",
+   "image": "https://i.scdn.co/image/ab67616100005174d103439250c5eb427e98d844",
+   "subtitle": "",
+   "playedAt": "2026-12-03T10:37:05.442Z"
+  },
   {
    "uri": "spotify:album:0udZw2fZdadIKWSAGHdlT6",
    "type": "album",
@@ -287,15 +296,6 @@
    "playedAt": "2026-11-12T21:00:05.211Z"
   },
   {
-   "uri": "spotify:artist:1VMXuPyhNldYomz8ojLKP7",
-   "type": "artist",
-   "name": "25時、ナイトコードで。",
-   "url": "https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7",
-   "image": "https://i.scdn.co/image/ab67616100005174d103439250c5eb427e98d844",
-   "subtitle": "",
-   "playedAt": "2026-11-10T14:19:20.400Z"
-  },
-  {
    "uri": "spotify:playlist:3n95MRT3utQcc0eFzlroJO",
    "type": "playlist",
    "name": "yuna1107's selection",
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-04",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-05",
    "count": 0,
@@ -2140,7 +2134,7 @@
   {
    "date": "2026-10-01",
    "count": 29,
-   "level": 3
+   "level": 2
   },
   {
    "date": "2026-10-02",
@@ -2435,7 +2429,7 @@
   {
    "date": "2026-11-29",
    "count": 55,
-   "level": 4
+   "level": 3
   },
   {
    "date": "2026-11-30",
@@ -2454,9 +2448,14 @@
   },
   {
    "date": "2026-12-03",
-   "count": 21,
-   "level": 2
+   "count": 79,
+   "level": 4
+  },
+  {
+   "date": "2026-12-04",
+   "count": 0,
+   "level": 0
   }
  ],
- "updatedAt": "2026-12-02T16:36:42.624Z"
+ "updatedAt": "2026-12-03T20:53:09.682Z"
 }
