@@ -88,13 +88,6 @@
    "image": "https://i.scdn.co/image/ab67616d0000485173637d757f7618d78b7aa933"
   },
   {
-   "name": "たぶん人生はバグだらけ",
-   "url": "https://open.spotify.com/track/0IGcerMUUScgG4BWrbm2bx",
-   "artists": "あおぎり高校, 栗駒こまる, 千代浦蝶美, 我部りえる, エトラ, ぷわぷわぽぷら",
-   "album": "あおバム",
-   "image": "https://i.scdn.co/image/ab67616d000048516ffd123b699018319d1f1205"
-  },
-  {
    "name": "酸欠少女",
    "url": "https://open.spotify.com/track/2RZXA7qGu9Ei3iNpKhv4TP",
    "artists": "Sayuri",
@@ -121,6 +114,13 @@
    "artists": "TOGENASHI TOGEARI",
    "album": "Let's give them the pinky finger",
    "image": "https://i.scdn.co/image/ab67616d000048516b080a6d3c7e58247fadf449"
+  },
+  {
+   "name": "タッタ",
+   "url": "https://open.spotify.com/track/3iSiM7qSwvcQmQmi3YKnZN",
+   "artists": "YUZU",
+   "album": "「謳おう」EP",
+   "image": "https://i.scdn.co/image/ab67616d00004851ec7d13e8905ea44c4d458b25"
   }
  ],
  "recent": [
@@ -131,7 +131,7 @@
    "url": "https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7",
    "image": "https://i.scdn.co/image/ab67616100005174d103439250c5eb427e98d844",
    "subtitle": "",
-   "playedAt": "2026-12-04T05:00:12.372Z"
+   "playedAt": "2026-12-04T13:10:00.507Z"
   },
   {
    "uri": "spotify:album:0udZw2fZdadIKWSAGHdlT6",
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-05",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-06",
    "count": 0,
@@ -2134,7 +2128,7 @@
   {
    "date": "2026-10-01",
    "count": 29,
-   "level": 3
+   "level": 2
   },
   {
    "date": "2026-10-02",
@@ -2453,9 +2447,14 @@
   },
   {
    "date": "2026-12-04",
-   "count": 21,
-   "level": 2
+   "count": 32,
+   "level": 3
+  },
+  {
+   "date": "2026-12-05",
+   "count": 0,
+   "level": 0
   }
  ],
- "updatedAt": "2026-12-04T10:31:41.534Z"
+ "updatedAt": "2026-12-05T02:47:01.080Z"
 }
