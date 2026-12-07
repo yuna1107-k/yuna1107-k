@@ -81,20 +81,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048510c2882dd6e63fa25a1f1678b"
   },
   {
-   "name": "化けの花 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&KAITO)",
-   "url": "https://open.spotify.com/track/4MOfm19a8JZvAEfcWJLGXV",
-   "artists": "25時、ナイトコードで。",
-   "album": "エンパープル/化けの花",
-   "image": "https://i.scdn.co/image/ab67616d000048513c340cb5f99c42267289f43f"
-  },
-  {
-   "name": "ビターチョコデコレーション (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&初音ミク)",
-   "url": "https://open.spotify.com/track/3JAiQh1GdTyryyj9FCH0ow",
-   "artists": "25時、ナイトコードで。",
-   "album": "25時、ナイトコードで。 SEKAI ALBUM vol.1",
-   "image": "https://i.scdn.co/image/ab67616d00004851c0427faf8898712182a84a06"
-  },
-  {
    "name": "タッタ",
    "url": "https://open.spotify.com/track/3iSiM7qSwvcQmQmi3YKnZN",
    "artists": "YUZU",
@@ -102,28 +88,78 @@
    "image": "https://i.scdn.co/image/ab67616d00004851ec7d13e8905ea44c4d458b25"
   },
   {
-   "name": "限りなく灰色へ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&鏡音リン)",
-   "url": "https://open.spotify.com/track/2kvYOzDQ8BZ9t0w3XU2Qpi",
-   "artists": "25時、ナイトコードで。",
-   "album": "限りなく灰色へ/アイディスマイル",
-   "image": "https://i.scdn.co/image/ab67616d0000485107fd0feba0f7e8a4d7313f61"
-  },
-  {
-   "name": "Bad Apple!! feat.SEKAI",
-   "url": "https://open.spotify.com/track/1plLng4yyfruXvu0lSZw6E",
-   "artists": "25時、ナイトコードで。",
-   "album": "25時、ナイトコードで。 SEKAI ALBUM vol.3",
-   "image": "https://i.scdn.co/image/ab67616d0000485193c8d07b4489601433b3ccfa"
-  },
-  {
    "name": "演劇 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&巡音ルカ)",
    "url": "https://open.spotify.com/track/2JXRsmp3NSW99Rvp2dcb7B",
    "artists": "25時、ナイトコードで。",
    "album": "演劇/25時の情熱",
    "image": "https://i.scdn.co/image/ab67616d00004851c85843f816a160a4421c327e"
+  },
+  {
+   "name": "Freesia",
+   "url": "https://open.spotify.com/track/3fnzEAx2md6hy6dsDKvIoU",
+   "artists": "Ushio Kou",
+   "album": "Freesia",
+   "image": "https://i.scdn.co/image/ab67616d00004851e7ce549fba3dc36d0142af20"
+  },
+  {
+   "name": "A Gentle Place to Stay",
+   "url": "https://open.spotify.com/track/6WMNteaM0dOaxsh4j5IZPc",
+   "artists": "My Little Pomodoro",
+   "album": "My Little Pomodoro (Lofi)",
+   "image": "https://i.scdn.co/image/ab67616d00004851289f233be79c54c84f219fdf"
+  },
+  {
+   "name": "自傷無色 (feat. 宵崎奏&朝比奈まふゆ&初音ミク)",
+   "url": "https://open.spotify.com/track/7yET1GJAYi88BSYtwgHjnK",
+   "artists": "25時、ナイトコードで。",
+   "album": "25時、ナイトコードで。 SEKAI ALBUM vol.1",
+   "image": "https://i.scdn.co/image/ab67616d00004851c0427faf8898712182a84a06"
+  },
+  {
+   "name": "酸欠少女",
+   "url": "https://open.spotify.com/track/2RZXA7qGu9Ei3iNpKhv4TP",
+   "artists": "Sayuri",
+   "album": "酸欠少女",
+   "image": "https://i.scdn.co/image/ab67616d00004851fbef4bb6c909795b8f8aab58"
   }
  ],
  "recent": [
+  {
+   "uri": "spotify:album:3i9zG4qBSaIXK6cvbtVhbG",
+   "type": "album",
+   "name": "子どもだったあなたへ",
+   "url": "https://open.spotify.com/album/3i9zG4qBSaIXK6cvbtVhbG",
+   "image": "https://i.scdn.co/image/ab67616d00001e025203aee3937b644d365ee1e3",
+   "subtitle": "Lucia",
+   "playedAt": "2026-12-06T23:47:10.916Z"
+  },
+  {
+   "uri": "spotify:playlist:5wPO0JBFcMFzGTdcFn55wV",
+   "type": "playlist",
+   "name": "死にたい、消えたい、辛い、泣きたいと思った時聴く曲",
+   "url": "https://open.spotify.com/playlist/5wPO0JBFcMFzGTdcFn55wV",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84c753196b3ae6ae410f3a9a3c",
+   "subtitle": "𝓨𝓾𝓶𝓮☆",
+   "playedAt": "2026-12-06T17:36:50.156Z"
+  },
+  {
+   "uri": "spotify:playlist:4tN82LPKdf6zMYZYEEECns",
+   "type": "playlist",
+   "name": "しにたいときにきくやつ",
+   "url": "https://open.spotify.com/playlist/4tN82LPKdf6zMYZYEEECns",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e42010b1e7fa837cc2cf9c78",
+   "subtitle": "ひな",
+   "playedAt": "2026-12-06T16:03:24.316Z"
+  },
+  {
+   "uri": "spotify:playlist:1fyZmmKax7y9uU2ry1DD3k",
+   "type": "playlist",
+   "name": "『超かぐや姫！』公式プレイリスト",
+   "url": "https://open.spotify.com/playlist/1fyZmmKax7y9uU2ry1DD3k",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84690f1fb3fa54688f2200d852",
+   "subtitle": "『超かぐや姫！』公式",
+   "playedAt": "2026-12-06T11:01:30.392Z"
+  },
   {
    "uri": "spotify:artist:1VMXuPyhNldYomz8ojLKP7",
    "type": "artist",
@@ -159,15 +195,6 @@
    "image": "https://mosaic.scdn.co/300/ab67616d00001e0257d5dbb45f6d68674b54b382ab67616d00001e0297207cb3e44e593cbdbb77fdab67616d00001e0299bdee8677185aa04152c906ab67616d00001e02e98e7320ff97ef982892768f",
    "subtitle": "Masamitsutomo",
    "playedAt": "2026-12-02T09:24:55.339Z"
-  },
-  {
-   "uri": "spotify:playlist:4tN82LPKdf6zMYZYEEECns",
-   "type": "playlist",
-   "name": "しにたいときにきくやつ",
-   "url": "https://open.spotify.com/playlist/4tN82LPKdf6zMYZYEEECns",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e42010b1e7fa837cc2cf9c78",
-   "subtitle": "ひな",
-   "playedAt": "2026-12-02T08:50:57.178Z"
   },
   {
    "uri": "spotify:artist:4a586LVXgHKQax8Ecy4zWS",
@@ -276,36 +303,17 @@
    "image": "https://i.scdn.co/image/ab67616d00001e028c4795175e03e83ce835d5af",
    "subtitle": "ROF-MAO",
    "playedAt": "2026-11-15T21:00:06.101Z"
-  },
-  {
-   "uri": "spotify:artist:4IyOW0gzISV2jqbkX78Uyp",
-   "type": "artist",
-   "name": "ROF-MAO",
-   "url": "https://open.spotify.com/artist/4IyOW0gzISV2jqbkX78Uyp",
-   "image": "https://i.scdn.co/image/ab67616100005174a98d63c5eaec3ec526556378",
-   "subtitle": "",
-   "playedAt": "2026-11-13T11:03:05.074Z"
-  },
-  {
-   "uri": "spotify:artist:53LkOsNxuRf7dy9VnKWNis",
-   "type": "artist",
-   "name": "Ushio Kou",
-   "url": "https://open.spotify.com/artist/53LkOsNxuRf7dy9VnKWNis",
-   "image": "https://i.scdn.co/image/ab67616100005174903a81c6f378111c0379ad32",
-   "subtitle": "",
-   "playedAt": "2026-11-12T21:00:05.211Z"
-  },
-  {
-   "uri": "spotify:playlist:3n95MRT3utQcc0eFzlroJO",
-   "type": "playlist",
-   "name": "yuna1107's selection",
-   "url": "https://open.spotify.com/playlist/3n95MRT3utQcc0eFzlroJO",
-   "image": "https://mosaic.scdn.co/300/ab67616d00001e026faeb9a38b4cbfbf7d899b8bab67616d00001e0279e1ca40773449b7a8c20d5fab67616d00001e02cf88bd1c6d3bfd3ac34605c8ab67616d00001e02f724e5bdf4ae3e50082c2403",
-   "subtitle": "yuna1107",
-   "playedAt": "2026-11-06T21:00:06.358Z"
   }
  ],
  "playlists": [
+  {
+   "name": "2026.12",
+   "url": "https://open.spotify.com/playlist/5TmLDTD4p1DPJnovicvpwC",
+   "image": "https://mosaic.scdn.co/300/ab6742d3000053b77ee7cf1c5201816712ca2ea5ab67616d00001e0206ba5ca4cfc69a6cf59be478ab67616d00001e02a19652713b50a721360c1775ab67616d00001e02b56ada0ba61d7787fb213f72",
+   "description": "",
+   "tracks": 4,
+   "createdAt": "2026-12-06T15:45:03Z"
+  },
   {
    "name": "孤独の音が聴こえる of 2026.11.27",
    "url": "https://open.spotify.com/playlist/3WVBEwrLgGNohQr3UPTWfe",
@@ -321,23 +329,9 @@
    "description": "",
    "tracks": 50,
    "createdAt": "2026-11-27T04:12:49Z"
-  },
-  {
-   "name": "Daily Mix 1 of 2026.11.26",
-   "url": "https://open.spotify.com/playlist/68Vsu8O07i3bhWo8eQ8x8K",
-   "image": "https://mosaic.scdn.co/300/ab67616d00001e021647da1817af6d7dadb69ab9ab67616d00001e024c5fbc140ca7885b0e21e3b5ab67616d00001e0281ef68ebba2055cc1de00278ab67616d00001e0293370e52081d8ca6bda63bd3",
-   "description": "",
-   "tracks": 50,
-   "createdAt": "2026-11-26T05:21:35Z"
   }
  ],
  "days": [
-  {
-   "date": "2025-12-07",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-08",
    "count": 0,
@@ -2352,7 +2346,7 @@
   {
    "date": "2026-11-16",
    "count": 30,
-   "level": 3
+   "level": 2
   },
   {
    "date": "2026-11-17",
@@ -2362,7 +2356,7 @@
   {
    "date": "2026-11-18",
    "count": 30,
-   "level": 3
+   "level": 2
   },
   {
    "date": "2026-11-19",
@@ -2377,7 +2371,7 @@
   {
    "date": "2026-11-21",
    "count": 10,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-22",
@@ -2417,7 +2411,7 @@
   {
    "date": "2026-11-29",
    "count": 55,
-   "level": 4
+   "level": 3
   },
   {
    "date": "2026-11-30",
@@ -2451,9 +2445,14 @@
   },
   {
    "date": "2026-12-06",
-   "count": 53,
+   "count": 66,
+   "level": 4
+  },
+  {
+   "date": "2026-12-07",
+   "count": 34,
    "level": 3
   }
  ],
- "updatedAt": "2026-12-06T02:06:06.978Z"
+ "updatedAt": "2026-12-07T02:17:59.829Z"
 }
