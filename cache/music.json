@@ -46,9 +46,9 @@
    "image": "https://i.scdn.co/image/ab67616d00001e02c63e9f758f4e8eceadabc3f0"
   },
   {
-   "name": "Hoshimachi Suisei",
-   "url": "https://open.spotify.com/artist/726WiFmWkohzodUxK3XjHX",
-   "image": "https://i.scdn.co/image/ab67616100005174de6b03e1ce3f4d3427e8cdf9"
+   "name": "Aimer",
+   "url": "https://open.spotify.com/artist/0bAsR2unSRpn6BQPEnNlZm",
+   "image": "https://i.scdn.co/image/ab67616100005174ecb2f33d56d05407f877aa81"
   }
  ],
  "tracks": [
@@ -88,13 +88,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851ec7d13e8905ea44c4d458b25"
   },
   {
-   "name": "演劇 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&巡音ルカ)",
-   "url": "https://open.spotify.com/track/2JXRsmp3NSW99Rvp2dcb7B",
-   "artists": "25時、ナイトコードで。",
-   "album": "演劇/25時の情熱",
-   "image": "https://i.scdn.co/image/ab67616d00004851c85843f816a160a4421c327e"
-  },
-  {
    "name": "Freesia",
    "url": "https://open.spotify.com/track/3fnzEAx2md6hy6dsDKvIoU",
    "artists": "Ushio Kou",
@@ -109,21 +102,37 @@
    "image": "https://i.scdn.co/image/ab67616d00004851289f233be79c54c84f219fdf"
   },
   {
-   "name": "自傷無色 (feat. 宵崎奏&朝比奈まふゆ&初音ミク)",
-   "url": "https://open.spotify.com/track/7yET1GJAYi88BSYtwgHjnK",
-   "artists": "25時、ナイトコードで。",
-   "album": "25時、ナイトコードで。 SEKAI ALBUM vol.1",
-   "image": "https://i.scdn.co/image/ab67616d00004851c0427faf8898712182a84a06"
-  },
-  {
    "name": "酸欠少女",
    "url": "https://open.spotify.com/track/2RZXA7qGu9Ei3iNpKhv4TP",
    "artists": "Sayuri",
    "album": "酸欠少女",
    "image": "https://i.scdn.co/image/ab67616d00004851fbef4bb6c909795b8f8aab58"
+  },
+  {
+   "name": "限りなく灰色へ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&鏡音リン)",
+   "url": "https://open.spotify.com/track/2kvYOzDQ8BZ9t0w3XU2Qpi",
+   "artists": "25時、ナイトコードで。",
+   "album": "限りなく灰色へ/アイディスマイル",
+   "image": "https://i.scdn.co/image/ab67616d0000485107fd0feba0f7e8a4d7313f61"
+  },
+  {
+   "name": "25時の情熱 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&KAITO)",
+   "url": "https://open.spotify.com/track/4zvzlWn47DOj3UvCAQqMwR",
+   "artists": "25時、ナイトコードで。",
+   "album": "演劇/25時の情熱",
+   "image": "https://i.scdn.co/image/ab67616d00004851c85843f816a160a4421c327e"
   }
  ],
  "recent": [
+  {
+   "uri": "spotify:playlist:5TmLDTD4p1DPJnovicvpwC",
+   "type": "playlist",
+   "name": "2026.12",
+   "url": "https://open.spotify.com/playlist/5TmLDTD4p1DPJnovicvpwC",
+   "image": "https://mosaic.scdn.co/300/ab6742d3000053b77ee7cf1c5201816712ca2ea5ab67616d00001e0206ba5ca4cfc69a6cf59be478ab67616d00001e02a19652713b50a721360c1775ab67616d00001e02b56ada0ba61d7787fb213f72",
+   "subtitle": "yuna1107",
+   "playedAt": "2026-12-08T01:38:03.979Z"
+  },
   {
    "uri": "spotify:album:3i9zG4qBSaIXK6cvbtVhbG",
    "type": "album",
@@ -131,14 +140,14 @@
    "url": "https://open.spotify.com/album/3i9zG4qBSaIXK6cvbtVhbG",
    "image": "https://i.scdn.co/image/ab67616d00001e025203aee3937b644d365ee1e3",
    "subtitle": "Lucia",
-   "playedAt": "2026-12-06T23:47:10.916Z"
+   "playedAt": "2026-12-07T09:02:43.552Z"
   },
   {
    "uri": "spotify:playlist:5wPO0JBFcMFzGTdcFn55wV",
    "type": "playlist",
    "name": "死にたい、消えたい、辛い、泣きたいと思った時聴く曲",
    "url": "https://open.spotify.com/playlist/5wPO0JBFcMFzGTdcFn55wV",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84c753196b3ae6ae410f3a9a3c",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72cc753196b3ae6ae410f3a9a3c",
    "subtitle": "𝓨𝓾𝓶𝓮☆",
    "playedAt": "2026-12-06T17:36:50.156Z"
   },
@@ -147,7 +156,7 @@
    "type": "playlist",
    "name": "しにたいときにきくやつ",
    "url": "https://open.spotify.com/playlist/4tN82LPKdf6zMYZYEEECns",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84e42010b1e7fa837cc2cf9c78",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e42010b1e7fa837cc2cf9c78",
    "subtitle": "ひな",
    "playedAt": "2026-12-06T16:03:24.316Z"
   },
@@ -156,7 +165,7 @@
    "type": "playlist",
    "name": "『超かぐや姫！』公式プレイリスト",
    "url": "https://open.spotify.com/playlist/1fyZmmKax7y9uU2ry1DD3k",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84690f1fb3fa54688f2200d852",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84690f1fb3fa54688f2200d852",
    "subtitle": "『超かぐや姫！』公式",
    "playedAt": "2026-12-06T11:01:30.392Z"
   },
@@ -294,15 +303,6 @@
    "image": "https://mosaic.scdn.co/300/ab67616d00001e0209d5d403b066e2995d4e787eab67616d00001e025ee78302fe48134795016cbfab67616d00001e028b75f8feeada19a8df25606fab67616d00001e02956d65faaaaff01d02509c7d",
    "subtitle": "yuna1107",
    "playedAt": "2026-11-21T09:27:46.877Z"
-  },
-  {
-   "uri": "spotify:album:0in7roneAT11AZEowdj56o",
-   "type": "single",
-   "name": "/SLASH",
-   "url": "https://open.spotify.com/album/0in7roneAT11AZEowdj56o",
-   "image": "https://i.scdn.co/image/ab67616d00001e028c4795175e03e83ce835d5af",
-   "subtitle": "ROF-MAO",
-   "playedAt": "2026-11-15T21:00:06.101Z"
   }
  ],
  "playlists": [
@@ -311,7 +311,7 @@
    "url": "https://open.spotify.com/playlist/5TmLDTD4p1DPJnovicvpwC",
    "image": "https://mosaic.scdn.co/300/ab6742d3000053b77ee7cf1c5201816712ca2ea5ab67616d00001e0206ba5ca4cfc69a6cf59be478ab67616d00001e02a19652713b50a721360c1775ab67616d00001e02b56ada0ba61d7787fb213f72",
    "description": "",
-   "tracks": 4,
+   "tracks": 13,
    "createdAt": "2026-12-06T15:45:03Z"
   },
   {
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-08",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-09",
    "count": 0,
@@ -2346,7 +2340,7 @@
   {
    "date": "2026-11-16",
    "count": 30,
-   "level": 2
+   "level": 3
   },
   {
    "date": "2026-11-17",
@@ -2356,7 +2350,7 @@
   {
    "date": "2026-11-18",
    "count": 30,
-   "level": 2
+   "level": 3
   },
   {
    "date": "2026-11-19",
@@ -2371,7 +2365,7 @@
   {
    "date": "2026-11-21",
    "count": 10,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-11-22",
@@ -2411,7 +2405,7 @@
   {
    "date": "2026-11-29",
    "count": 55,
-   "level": 3
+   "level": 4
   },
   {
    "date": "2026-11-30",
@@ -2450,9 +2444,14 @@
   },
   {
    "date": "2026-12-07",
-   "count": 34,
+   "count": 46,
    "level": 3
+  },
+  {
+   "date": "2026-12-08",
+   "count": 9,
+   "level": 1
   }
  ],
- "updatedAt": "2026-12-07T02:17:59.829Z"
+ "updatedAt": "2026-12-08T06:59:38.923Z"
 }
