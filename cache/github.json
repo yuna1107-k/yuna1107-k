@@ -4,8 +4,8 @@
   "url": "https://github.com/yuna1107-k"
  },
  "totals": {
-  "contributions": 2401,
-  "commits": 1435,
+  "contributions": 2405,
+  "commits": 1439,
   "pullRequests": 277,
   "issues": 163,
   "reviews": 0,
@@ -14,11 +14,6 @@
   "privateRepos": 41
  },
  "days": [
-  {
-   "date": "2025-12-09",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-10",
    "level": 0,
@@ -1843,6 +1838,11 @@
    "date": "2026-12-09",
    "level": 0,
    "count": 0
+  },
+  {
+   "date": "2026-12-10",
+   "level": 1,
+   "count": 4
   }
  ],
  "repositories": [
@@ -1895,20 +1895,20 @@
    "commits": 8
   },
   {
+   "name": "Algorithm",
+   "url": "https://github.com/yuna1107-k/Algorithm",
+   "isPrivate": false,
+   "language": "C",
+   "color": "#555555",
+   "commits": 7
+  },
+  {
    "name": "Uyatame-CD-Ripping-Tool-UCRT",
    "url": "https://github.com/uyatame/Uyatame-CD-Ripping-Tool-UCRT",
    "isPrivate": false,
    "language": "Kotlin",
    "color": "#A97BFF",
    "commits": 6
-  },
-  {
-   "name": "HCE_Android",
-   "url": "https://github.com/yuna1107-k/HCE_Android",
-   "isPrivate": false,
-   "language": "Kotlin",
-   "color": "#A97BFF",
-   "commits": 5
   }
  ],
  "languages": [
@@ -1943,15 +1943,15 @@
    "commits": 11
   },
   {
+   "name": "C",
+   "color": "#555555",
+   "commits": 7
+  },
+  {
    "name": "C++",
    "color": "#f34b7d",
    "commits": 3
-  },
-  {
-   "name": "C",
-   "color": "#555555",
-   "commits": 3
   }
  ],
- "updatedAt": "2026-12-09T05:20:17.488Z"
+ "updatedAt": "2026-12-10T09:13:57.506Z"
 }

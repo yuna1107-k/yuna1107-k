@@ -46,9 +46,9 @@
    "image": "https://i.scdn.co/image/ab67616d00001e02c63e9f758f4e8eceadabc3f0"
   },
   {
-   "name": "Aimer",
-   "url": "https://open.spotify.com/artist/0bAsR2unSRpn6BQPEnNlZm",
-   "image": "https://i.scdn.co/image/ab67616100005174ecb2f33d56d05407f877aa81"
+   "name": "Hoshimachi Suisei",
+   "url": "https://open.spotify.com/artist/726WiFmWkohzodUxK3XjHX",
+   "image": "https://i.scdn.co/image/ab67616100005174de6b03e1ce3f4d3427e8cdf9"
   }
  ],
  "tracks": [
@@ -88,13 +88,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851ec7d13e8905ea44c4d458b25"
   },
   {
-   "name": "Freesia",
-   "url": "https://open.spotify.com/track/3fnzEAx2md6hy6dsDKvIoU",
-   "artists": "Ushio Kou",
-   "album": "Freesia",
-   "image": "https://i.scdn.co/image/ab67616d00004851e7ce549fba3dc36d0142af20"
-  },
-  {
    "name": "A Gentle Place to Stay",
    "url": "https://open.spotify.com/track/6WMNteaM0dOaxsh4j5IZPc",
    "artists": "My Little Pomodoro",
@@ -116,14 +109,30 @@
    "image": "https://i.scdn.co/image/ab67616d0000485107fd0feba0f7e8a4d7313f61"
   },
   {
-   "name": "25時の情熱 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&KAITO)",
-   "url": "https://open.spotify.com/track/4zvzlWn47DOj3UvCAQqMwR",
-   "artists": "25時、ナイトコードで。",
-   "album": "演劇/25時の情熱",
-   "image": "https://i.scdn.co/image/ab67616d00004851c85843f816a160a4421c327e"
+   "name": "わたしのアール",
+   "url": "https://open.spotify.com/track/6FcvYpbnbVqXKRd3Kl9AvC",
+   "artists": "WADATAKEAKI KurageP",
+   "album": "わたしの未成年観測",
+   "image": "https://i.scdn.co/image/ab67616d00004851838599bf66f74d68baa3e183"
+  },
+  {
+   "name": "Flyer!",
+   "url": "https://open.spotify.com/track/08kZmlYtb5wU0C6kqk2LSR",
+   "artists": "Chinozo",
+   "album": "The Hollows",
+   "image": "https://i.scdn.co/image/ab67616d000048515473166b9161a67d5791abb2"
   }
  ],
  "recent": [
+  {
+   "uri": "spotify:album:5vBL2UwpiOUtBUEWD4RA5F",
+   "type": "single",
+   "name": "Amore",
+   "url": "https://open.spotify.com/album/5vBL2UwpiOUtBUEWD4RA5F",
+   "image": "https://i.scdn.co/image/ab67616d00001e02ea1d818a8953f873bfa0f235",
+   "subtitle": "ReoNa",
+   "playedAt": "2026-12-10T03:56:32.594Z"
+  },
   {
    "uri": "spotify:playlist:5TmLDTD4p1DPJnovicvpwC",
    "type": "playlist",
@@ -131,7 +140,25 @@
    "url": "https://open.spotify.com/playlist/5TmLDTD4p1DPJnovicvpwC",
    "image": "https://mosaic.scdn.co/300/ab6742d3000053b77ee7cf1c5201816712ca2ea5ab67616d00001e0206ba5ca4cfc69a6cf59be478ab67616d00001e02a19652713b50a721360c1775ab67616d00001e02b56ada0ba61d7787fb213f72",
    "subtitle": "yuna1107",
-   "playedAt": "2026-12-08T01:38:03.979Z"
+   "playedAt": "2026-12-10T03:37:49.084Z"
+  },
+  {
+   "uri": "spotify:album:49CqjyyEvZVjojy9zLpYhQ",
+   "type": "single",
+   "name": "だって僕は",
+   "url": "https://open.spotify.com/album/49CqjyyEvZVjojy9zLpYhQ",
+   "image": "https://i.scdn.co/image/ab67616d00001e02845e2d7311fa849fda45d74b",
+   "subtitle": "Hoshimachi Suisei",
+   "playedAt": "2026-12-09T10:12:51.384Z"
+  },
+  {
+   "uri": "spotify:playlist:6M6yzhVRSRhSGWWggBGFcH",
+   "type": "playlist",
+   "name": "Angel Beats!",
+   "url": "https://open.spotify.com/playlist/6M6yzhVRSRhSGWWggBGFcH",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c73ca49c1fc29a2e44c7029d",
+   "subtitle": "Eldesson Yoga",
+   "playedAt": "2026-12-08T23:39:04.476Z"
   },
   {
    "uri": "spotify:album:3i9zG4qBSaIXK6cvbtVhbG",
@@ -147,7 +174,7 @@
    "type": "playlist",
    "name": "死にたい、消えたい、辛い、泣きたいと思った時聴く曲",
    "url": "https://open.spotify.com/playlist/5wPO0JBFcMFzGTdcFn55wV",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72cc753196b3ae6ae410f3a9a3c",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c753196b3ae6ae410f3a9a3c",
    "subtitle": "𝓨𝓾𝓶𝓮☆",
    "playedAt": "2026-12-06T17:36:50.156Z"
   },
@@ -276,33 +303,6 @@
    "image": "https://mosaic.scdn.co/300/ab67616d00001e0252c240a022d3583816d01cbcab67616d00001e0293bee44940d12c191739e469ab67616d00001e0294c2c462f1890104d96c547cab67616d00001e02ce59cf34942e6a18899735bc",
    "subtitle": "yuna1107",
    "playedAt": "2026-11-27T06:21:08.167Z"
-  },
-  {
-   "uri": "spotify:artist:46j7YE7YDwC1zb7RnoyLiV",
-   "type": "artist",
-   "name": "STUDY WITH MIKU",
-   "url": "https://open.spotify.com/artist/46j7YE7YDwC1zb7RnoyLiV",
-   "image": "https://i.scdn.co/image/ab67616d00001e027ea8fc5b4965afa1ec80aa94",
-   "subtitle": "",
-   "playedAt": "2026-11-22T21:00:06.025Z"
-  },
-  {
-   "uri": "spotify:playlist:2gFbYD3tAvBm03W05jK9dy",
-   "type": "playlist",
-   "name": "2026.11.",
-   "url": "https://open.spotify.com/playlist/2gFbYD3tAvBm03W05jK9dy",
-   "image": "https://mosaic.scdn.co/300/ab67616d00001e0233c05e1d08fec494a30bd240ab67616d00001e028abcade3933e1316a11880b4ab67616d00001e02ca953009fab631f7ffd31a87ab67616d00001e02fbef4bb6c909795b8f8aab58",
-   "subtitle": "yuna1107",
-   "playedAt": "2026-11-22T16:42:43.220Z"
-  },
-  {
-   "uri": "spotify:playlist:4Hw5rkEgCB9rA9FlASyFad",
-   "type": "playlist",
-   "name": "Daily Mix 1 of 2026.11.19",
-   "url": "https://open.spotify.com/playlist/4Hw5rkEgCB9rA9FlASyFad",
-   "image": "https://mosaic.scdn.co/300/ab67616d00001e0209d5d403b066e2995d4e787eab67616d00001e025ee78302fe48134795016cbfab67616d00001e028b75f8feeada19a8df25606fab67616d00001e02956d65faaaaff01d02509c7d",
-   "subtitle": "yuna1107",
-   "playedAt": "2026-11-21T09:27:46.877Z"
   }
  ],
  "playlists": [
@@ -311,7 +311,7 @@
    "url": "https://open.spotify.com/playlist/5TmLDTD4p1DPJnovicvpwC",
    "image": "https://mosaic.scdn.co/300/ab6742d3000053b77ee7cf1c5201816712ca2ea5ab67616d00001e0206ba5ca4cfc69a6cf59be478ab67616d00001e02a19652713b50a721360c1775ab67616d00001e02b56ada0ba61d7787fb213f72",
    "description": "",
-   "tracks": 13,
+   "tracks": 15,
    "createdAt": "2026-12-06T15:45:03Z"
   },
   {
@@ -332,18 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-09",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
-  {
-   "date": "2025-12-10",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-11",
    "count": 0,
@@ -2110,7 +2098,7 @@
   {
    "date": "2026-10-01",
    "count": 29,
-   "level": 2
+   "level": 3
   },
   {
    "date": "2026-10-02",
@@ -2451,7 +2439,17 @@
    "date": "2026-12-08",
    "count": 9,
    "level": 1
+  },
+  {
+   "date": "2026-12-09",
+   "count": 13,
+   "level": 2
+  },
+  {
+   "date": "2026-12-10",
+   "count": 6,
+   "level": 1
   }
  ],
- "updatedAt": "2026-12-08T06:59:38.923Z"
+ "updatedAt": "2026-12-10T09:13:51.486Z"
 }
