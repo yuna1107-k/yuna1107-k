@@ -109,21 +109,30 @@
    "image": "https://i.scdn.co/image/ab67616d0000485107fd0feba0f7e8a4d7313f61"
   },
   {
+   "name": "Amore",
+   "url": "https://open.spotify.com/track/5HMuyrjj7GrQPyDE7PGE9K",
+   "artists": "ReoNa",
+   "album": "Amore",
+   "image": "https://i.scdn.co/image/ab67616d00004851ea1d818a8953f873bfa0f235"
+  },
+  {
    "name": "わたしのアール",
    "url": "https://open.spotify.com/track/6FcvYpbnbVqXKRd3Kl9AvC",
    "artists": "WADATAKEAKI KurageP",
    "album": "わたしの未成年観測",
    "image": "https://i.scdn.co/image/ab67616d00004851838599bf66f74d68baa3e183"
-  },
-  {
-   "name": "Flyer!",
-   "url": "https://open.spotify.com/track/08kZmlYtb5wU0C6kqk2LSR",
-   "artists": "Chinozo",
-   "album": "The Hollows",
-   "image": "https://i.scdn.co/image/ab67616d000048515473166b9161a67d5791abb2"
   }
  ],
  "recent": [
+  {
+   "uri": "spotify:artist:2SIBY7Jwq1kYng12Zguo3C",
+   "type": "artist",
+   "name": "ReoNa",
+   "url": "https://open.spotify.com/artist/2SIBY7Jwq1kYng12Zguo3C",
+   "image": "https://i.scdn.co/image/ab6761610000517477de25d69738750d0909b03b",
+   "subtitle": "",
+   "playedAt": "2026-12-11T06:21:31.323Z"
+  },
   {
    "uri": "spotify:album:5vBL2UwpiOUtBUEWD4RA5F",
    "type": "single",
@@ -156,7 +165,7 @@
    "type": "playlist",
    "name": "Angel Beats!",
    "url": "https://open.spotify.com/playlist/6M6yzhVRSRhSGWWggBGFcH",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c73ca49c1fc29a2e44c7029d",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84c73ca49c1fc29a2e44c7029d",
    "subtitle": "Eldesson Yoga",
    "playedAt": "2026-12-08T23:39:04.476Z"
   },
@@ -174,7 +183,7 @@
    "type": "playlist",
    "name": "死にたい、消えたい、辛い、泣きたいと思った時聴く曲",
    "url": "https://open.spotify.com/playlist/5wPO0JBFcMFzGTdcFn55wV",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c753196b3ae6ae410f3a9a3c",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84c753196b3ae6ae410f3a9a3c",
    "subtitle": "𝓨𝓾𝓶𝓮☆",
    "playedAt": "2026-12-06T17:36:50.156Z"
   },
@@ -294,15 +303,6 @@
    "image": "https://i.scdn.co/image/ab67616d00001e025bf2991ec5b99d5fd92beb43",
    "subtitle": "MIMI",
    "playedAt": "2026-11-27T06:26:05.277Z"
-  },
-  {
-   "uri": "spotify:playlist:1P6jxVBaEQFoLJMbY5E1g4",
-   "type": "playlist",
-   "name": "Daily Mix 1 of 2026.11.27",
-   "url": "https://open.spotify.com/playlist/1P6jxVBaEQFoLJMbY5E1g4",
-   "image": "https://mosaic.scdn.co/300/ab67616d00001e0252c240a022d3583816d01cbcab67616d00001e0293bee44940d12c191739e469ab67616d00001e0294c2c462f1890104d96c547cab67616d00001e02ce59cf34942e6a18899735bc",
-   "subtitle": "yuna1107",
-   "playedAt": "2026-11-27T06:21:08.167Z"
   }
  ],
  "playlists": [
@@ -311,7 +311,7 @@
    "url": "https://open.spotify.com/playlist/5TmLDTD4p1DPJnovicvpwC",
    "image": "https://mosaic.scdn.co/300/ab6742d3000053b77ee7cf1c5201816712ca2ea5ab67616d00001e0206ba5ca4cfc69a6cf59be478ab67616d00001e02a19652713b50a721360c1775ab67616d00001e02b56ada0ba61d7787fb213f72",
    "description": "",
-   "tracks": 15,
+   "tracks": 16,
    "createdAt": "2026-12-06T15:45:03Z"
   },
   {
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-11",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-12",
    "count": 0,
@@ -2449,7 +2443,12 @@
    "date": "2026-12-10",
    "count": 6,
    "level": 1
+  },
+  {
+   "date": "2026-12-11",
+   "count": 13,
+   "level": 2
   }
  ],
- "updatedAt": "2026-12-10T09:13:51.486Z"
+ "updatedAt": "2026-12-11T10:48:29.304Z"
 }
