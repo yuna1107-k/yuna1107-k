@@ -88,6 +88,13 @@
    "image": "https://i.scdn.co/image/ab67616d00004851ec7d13e8905ea44c4d458b25"
   },
   {
+   "name": "敗走",
+   "url": "https://open.spotify.com/track/5AZrJILoAIwoJO1knIntpp",
+   "artists": "ReoNa",
+   "album": "Lv.1 職業：人間 (Special Edition)",
+   "image": "https://i.scdn.co/image/ab67616d000048510f79517a9a412a134ed8438e"
+  },
+  {
    "name": "A Gentle Place to Stay",
    "url": "https://open.spotify.com/track/6WMNteaM0dOaxsh4j5IZPc",
    "artists": "My Little Pomodoro",
@@ -114,16 +121,18 @@
    "artists": "ReoNa",
    "album": "Amore",
    "image": "https://i.scdn.co/image/ab67616d00004851ea1d818a8953f873bfa0f235"
-  },
-  {
-   "name": "わたしのアール",
-   "url": "https://open.spotify.com/track/6FcvYpbnbVqXKRd3Kl9AvC",
-   "artists": "WADATAKEAKI KurageP",
-   "album": "わたしの未成年観測",
-   "image": "https://i.scdn.co/image/ab67616d00004851838599bf66f74d68baa3e183"
   }
  ],
  "recent": [
+  {
+   "uri": "spotify:artist:1VMXuPyhNldYomz8ojLKP7",
+   "type": "artist",
+   "name": "25時、ナイトコードで。",
+   "url": "https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7",
+   "image": "https://i.scdn.co/image/ab67616100005174d103439250c5eb427e98d844",
+   "subtitle": "",
+   "playedAt": "2026-12-12T08:50:30.859Z"
+  },
   {
    "uri": "spotify:artist:2SIBY7Jwq1kYng12Zguo3C",
    "type": "artist",
@@ -131,7 +140,7 @@
    "url": "https://open.spotify.com/artist/2SIBY7Jwq1kYng12Zguo3C",
    "image": "https://i.scdn.co/image/ab6761610000517477de25d69738750d0909b03b",
    "subtitle": "",
-   "playedAt": "2026-12-11T06:21:31.323Z"
+   "playedAt": "2026-12-12T06:31:29.393Z"
   },
   {
    "uri": "spotify:album:5vBL2UwpiOUtBUEWD4RA5F",
@@ -204,15 +213,6 @@
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84690f1fb3fa54688f2200d852",
    "subtitle": "『超かぐや姫！』公式",
    "playedAt": "2026-12-06T11:01:30.392Z"
-  },
-  {
-   "uri": "spotify:artist:1VMXuPyhNldYomz8ojLKP7",
-   "type": "artist",
-   "name": "25時、ナイトコードで。",
-   "url": "https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7",
-   "image": "https://i.scdn.co/image/ab67616100005174d103439250c5eb427e98d844",
-   "subtitle": "",
-   "playedAt": "2026-12-05T21:06:59.295Z"
   },
   {
    "uri": "spotify:album:0udZw2fZdadIKWSAGHdlT6",
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-12",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-13",
    "count": 0,
@@ -2192,7 +2186,7 @@
   {
    "date": "2026-10-21",
    "count": 54,
-   "level": 3
+   "level": 4
   },
   {
    "date": "2026-10-22",
@@ -2448,7 +2442,12 @@
    "date": "2026-12-11",
    "count": 13,
    "level": 2
+  },
+  {
+   "date": "2026-12-12",
+   "count": 20,
+   "level": 2
   }
  ],
- "updatedAt": "2026-12-11T10:48:29.304Z"
+ "updatedAt": "2026-12-12T10:53:38.396Z"
 }
