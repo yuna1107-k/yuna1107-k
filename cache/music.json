@@ -88,6 +88,13 @@
    "image": "https://i.scdn.co/image/ab67616d00004851ec7d13e8905ea44c4d458b25"
   },
   {
+   "name": "限りなく灰色へ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&鏡音リン)",
+   "url": "https://open.spotify.com/track/2kvYOzDQ8BZ9t0w3XU2Qpi",
+   "artists": "25時、ナイトコードで。",
+   "album": "限りなく灰色へ/アイディスマイル",
+   "image": "https://i.scdn.co/image/ab67616d0000485107fd0feba0f7e8a4d7313f61"
+  },
+  {
    "name": "敗走",
    "url": "https://open.spotify.com/track/5AZrJILoAIwoJO1knIntpp",
    "artists": "ReoNa",
@@ -109,13 +116,6 @@
    "image": "https://i.scdn.co/image/ab67616d00004851fbef4bb6c909795b8f8aab58"
   },
   {
-   "name": "限りなく灰色へ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&鏡音リン)",
-   "url": "https://open.spotify.com/track/2kvYOzDQ8BZ9t0w3XU2Qpi",
-   "artists": "25時、ナイトコードで。",
-   "album": "限りなく灰色へ/アイディスマイル",
-   "image": "https://i.scdn.co/image/ab67616d0000485107fd0feba0f7e8a4d7313f61"
-  },
-  {
    "name": "Amore",
    "url": "https://open.spotify.com/track/5HMuyrjj7GrQPyDE7PGE9K",
    "artists": "ReoNa",
@@ -131,7 +131,7 @@
    "url": "https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7",
    "image": "https://i.scdn.co/image/ab67616100005174d103439250c5eb427e98d844",
    "subtitle": "",
-   "playedAt": "2026-12-12T08:50:30.859Z"
+   "playedAt": "2026-12-12T09:52:23.773Z"
   },
   {
    "uri": "spotify:artist:2SIBY7Jwq1kYng12Zguo3C",
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-13",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-14",
    "count": 0,
@@ -2445,9 +2439,14 @@
   },
   {
    "date": "2026-12-12",
-   "count": 20,
+   "count": 21,
    "level": 2
+  },
+  {
+   "date": "2026-12-13",
+   "count": 0,
+   "level": 0
   }
  ],
- "updatedAt": "2026-12-12T10:53:38.396Z"
+ "updatedAt": "2026-12-13T08:59:36.691Z"
 }
