@@ -16,14 +16,14 @@
    "image": "https://i.scdn.co/image/ab676161000051748e845ff0d9a9fac632f423d0"
   },
   {
-   "name": "内緒のピアス",
-   "url": "https://open.spotify.com/artist/7qBT0UgBDfLt3ZpKLUzFBL",
-   "image": "https://i.scdn.co/image/ab67616100005174167079103a3d5d9f69bcbe50"
-  },
-  {
    "name": "ROF-MAO",
    "url": "https://open.spotify.com/artist/4IyOW0gzISV2jqbkX78Uyp",
    "image": "https://i.scdn.co/image/ab67616100005174a98d63c5eaec3ec526556378"
+  },
+  {
+   "name": "内緒のピアス",
+   "url": "https://open.spotify.com/artist/7qBT0UgBDfLt3ZpKLUzFBL",
+   "image": "https://i.scdn.co/image/ab67616100005174167079103a3d5d9f69bcbe50"
   },
   {
    "name": "*Luna",
@@ -46,9 +46,9 @@
    "image": "https://i.scdn.co/image/ab67616d00001e02c63e9f758f4e8eceadabc3f0"
   },
   {
-   "name": "Hoshimachi Suisei",
-   "url": "https://open.spotify.com/artist/726WiFmWkohzodUxK3XjHX",
-   "image": "https://i.scdn.co/image/ab67616100005174de6b03e1ce3f4d3427e8cdf9"
+   "name": "Aimer",
+   "url": "https://open.spotify.com/artist/0bAsR2unSRpn6BQPEnNlZm",
+   "image": "https://i.scdn.co/image/ab67616100005174ecb2f33d56d05407f877aa81"
   }
  ],
  "tracks": [
@@ -58,6 +58,13 @@
    "artists": "Cellmates",
    "album": "B.O.G.S",
    "image": "https://i.scdn.co/image/ab67616d000048516faeb9a38b4cbfbf7d899b8b"
+  },
+  {
+   "name": "幸福刑 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&MEIKO)",
+   "url": "https://open.spotify.com/track/49yCnmyR33GiVZrNDVbHZk",
+   "artists": "25時、ナイトコードで。",
+   "album": "その絵の名前は/幸福刑",
+   "image": "https://i.scdn.co/image/ab67616d000048510c2882dd6e63fa25a1f1678b"
   },
   {
    "name": "New street, New world",
@@ -74,53 +81,46 @@
    "image": "https://i.scdn.co/image/ab67616d0000485107fd0feba0f7e8a4d7313f61"
   },
   {
-   "name": "タッタ",
-   "url": "https://open.spotify.com/track/3iSiM7qSwvcQmQmi3YKnZN",
-   "artists": "YUZU",
-   "album": "「謳おう」EP",
-   "image": "https://i.scdn.co/image/ab67616d00004851ec7d13e8905ea44c4d458b25"
-  },
-  {
-   "name": "幸福刑 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&MEIKO)",
-   "url": "https://open.spotify.com/track/49yCnmyR33GiVZrNDVbHZk",
+   "name": "化けの花 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&KAITO)",
+   "url": "https://open.spotify.com/track/4MOfm19a8JZvAEfcWJLGXV",
    "artists": "25時、ナイトコードで。",
-   "album": "その絵の名前は/幸福刑",
-   "image": "https://i.scdn.co/image/ab67616d000048510c2882dd6e63fa25a1f1678b"
+   "album": "エンパープル/化けの花",
+   "image": "https://i.scdn.co/image/ab67616d000048513c340cb5f99c42267289f43f"
   },
   {
-   "name": "敗走",
-   "url": "https://open.spotify.com/track/5AZrJILoAIwoJO1knIntpp",
-   "artists": "ReoNa",
-   "album": "Lv.1 職業：人間 (Special Edition)",
-   "image": "https://i.scdn.co/image/ab67616d000048510f79517a9a412a134ed8438e"
-  },
-  {
-   "name": "再生 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&鏡音リン)",
-   "url": "https://open.spotify.com/track/6EVWRJasYUJ6Y043KvoAwx",
+   "name": "飾って (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&鏡音レン)",
+   "url": "https://open.spotify.com/track/4srO6JrZnA9lzQoDg8w1bw",
    "artists": "25時、ナイトコードで。",
-   "album": "カナデトモスソラ/再生",
-   "image": "https://i.scdn.co/image/ab67616d00004851b9649f83b7f3a18526942ede"
+   "album": "虚無さん/飾って",
+   "image": "https://i.scdn.co/image/ab67616d000048519be05ba2b2468ce80aab665b"
   },
   {
-   "name": "A Gentle Place to Stay",
-   "url": "https://open.spotify.com/track/6WMNteaM0dOaxsh4j5IZPc",
-   "artists": "My Little Pomodoro",
-   "album": "My Little Pomodoro (Lofi)",
-   "image": "https://i.scdn.co/image/ab67616d00004851289f233be79c54c84f219fdf"
+   "name": "25時の情熱 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&KAITO)",
+   "url": "https://open.spotify.com/track/4zvzlWn47DOj3UvCAQqMwR",
+   "artists": "25時、ナイトコードで。",
+   "album": "演劇/25時の情熱",
+   "image": "https://i.scdn.co/image/ab67616d00004851c85843f816a160a4421c327e"
   },
   {
-   "name": "酸欠少女",
-   "url": "https://open.spotify.com/track/2RZXA7qGu9Ei3iNpKhv4TP",
-   "artists": "Sayuri",
-   "album": "酸欠少女",
-   "image": "https://i.scdn.co/image/ab67616d00004851fbef4bb6c909795b8f8aab58"
+   "name": "演劇 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&巡音ルカ)",
+   "url": "https://open.spotify.com/track/2JXRsmp3NSW99Rvp2dcb7B",
+   "artists": "25時、ナイトコードで。",
+   "album": "演劇/25時の情熱",
+   "image": "https://i.scdn.co/image/ab67616d00004851c85843f816a160a4421c327e"
   },
   {
-   "name": "Amore",
-   "url": "https://open.spotify.com/track/5HMuyrjj7GrQPyDE7PGE9K",
-   "artists": "ReoNa",
-   "album": "Amore",
-   "image": "https://i.scdn.co/image/ab67616d00004851ea1d818a8953f873bfa0f235"
+   "name": "君の夜をくれ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&巡音ルカ)",
+   "url": "https://open.spotify.com/track/2vHBuAazYaiRSx9fTdb575",
+   "artists": "25時、ナイトコードで。",
+   "album": "君の夜をくれ/Iなんです",
+   "image": "https://i.scdn.co/image/ab67616d00004851530e4ade42185f7b133c7685"
+  },
+  {
+   "name": "悔やむと書いてミライ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&初音ミク)",
+   "url": "https://open.spotify.com/track/3Ic8LWEJqtJ7XrAylWHosN",
+   "artists": "25時、ナイトコードで。",
+   "album": "悔やむと書いてミライ/携帯恋話/ジャックポットサッドガール",
+   "image": "https://i.scdn.co/image/ab67616d000048518c489aa548f8ad7a4f078abd"
   }
  ],
  "recent": [
@@ -131,7 +131,7 @@
    "url": "https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7",
    "image": "https://i.scdn.co/image/ab67616100005174d103439250c5eb427e98d844",
    "subtitle": "",
-   "playedAt": "2026-12-14T09:20:54.570Z"
+   "playedAt": "2026-12-15T13:51:17.267Z"
   },
   {
    "uri": "spotify:artist:2SIBY7Jwq1kYng12Zguo3C",
@@ -332,18 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-15",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
-  {
-   "date": "2025-12-16",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-17",
    "count": 0,
@@ -2174,7 +2162,7 @@
   {
    "date": "2026-10-21",
    "count": 54,
-   "level": 4
+   "level": 3
   },
   {
    "date": "2026-10-22",
@@ -2369,7 +2357,7 @@
   {
    "date": "2026-11-29",
    "count": 55,
-   "level": 4
+   "level": 3
   },
   {
    "date": "2026-11-30",
@@ -2443,9 +2431,19 @@
   },
   {
    "date": "2026-12-14",
-   "count": 10,
-   "level": 2
+   "count": 55,
+   "level": 3
+  },
+  {
+   "date": "2026-12-15",
+   "count": 101,
+   "level": 4
+  },
+  {
+   "date": "2026-12-16",
+   "count": 0,
+   "level": 0
   }
  ],
- "updatedAt": "2026-12-14T09:22:57.346Z"
+ "updatedAt": "2026-12-15T15:17:07.046Z"
 }
