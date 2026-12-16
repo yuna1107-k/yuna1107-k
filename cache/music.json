@@ -131,7 +131,7 @@
    "url": "https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7",
    "image": "https://i.scdn.co/image/ab67616100005174d103439250c5eb427e98d844",
    "subtitle": "",
-   "playedAt": "2026-12-15T13:51:17.267Z"
+   "playedAt": "2026-12-15T14:04:15.068Z"
   },
   {
    "uri": "spotify:artist:2SIBY7Jwq1kYng12Zguo3C",
@@ -2436,7 +2436,7 @@
   },
   {
    "date": "2026-12-15",
-   "count": 101,
+   "count": 102,
    "level": 4
   },
   {
@@ -2445,5 +2445,5 @@
    "level": 0
   }
  ],
- "updatedAt": "2026-12-15T15:17:07.046Z"
+ "updatedAt": "2026-12-16T09:26:48.257Z"
 }
