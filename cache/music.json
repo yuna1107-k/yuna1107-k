@@ -81,6 +81,13 @@
    "image": "https://i.scdn.co/image/ab67616d0000485107fd0feba0f7e8a4d7313f61"
   },
   {
+   "name": "妄想感傷代償連盟 (feat. 宵崎奏&東雲絵名&初音ミク)",
+   "url": "https://open.spotify.com/track/2sJJQc8Jfn3zc73vWa4e88",
+   "artists": "25時、ナイトコードで。",
+   "album": "25時、ナイトコードで。 SEKAI ALBUM vol.2",
+   "image": "https://i.scdn.co/image/ab67616d000048519c66592ef2a821f84b9a3426"
+  },
+  {
    "name": "化けの花 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&KAITO)",
    "url": "https://open.spotify.com/track/4MOfm19a8JZvAEfcWJLGXV",
    "artists": "25時、ナイトコードで。",
@@ -114,13 +121,6 @@
    "artists": "25時、ナイトコードで。",
    "album": "君の夜をくれ/Iなんです",
    "image": "https://i.scdn.co/image/ab67616d00004851530e4ade42185f7b133c7685"
-  },
-  {
-   "name": "悔やむと書いてミライ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&初音ミク)",
-   "url": "https://open.spotify.com/track/3Ic8LWEJqtJ7XrAylWHosN",
-   "artists": "25時、ナイトコードで。",
-   "album": "悔やむと書いてミライ/携帯恋話/ジャックポットサッドガール",
-   "image": "https://i.scdn.co/image/ab67616d000048518c489aa548f8ad7a4f078abd"
   }
  ],
  "recent": [
@@ -131,7 +131,7 @@
    "url": "https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7",
    "image": "https://i.scdn.co/image/ab67616100005174d103439250c5eb427e98d844",
    "subtitle": "",
-   "playedAt": "2026-12-15T14:04:15.068Z"
+   "playedAt": "2026-12-16T23:49:27.441Z"
   },
   {
    "uri": "spotify:artist:2SIBY7Jwq1kYng12Zguo3C",
@@ -140,7 +140,7 @@
    "url": "https://open.spotify.com/artist/2SIBY7Jwq1kYng12Zguo3C",
    "image": "https://i.scdn.co/image/ab6761610000517477de25d69738750d0909b03b",
    "subtitle": "",
-   "playedAt": "2026-12-12T06:31:29.393Z"
+   "playedAt": "2026-12-16T23:32:41.689Z"
   },
   {
    "uri": "spotify:album:5vBL2UwpiOUtBUEWD4RA5F",
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-17",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-18",
    "count": 0,
@@ -2317,7 +2311,7 @@
   {
    "date": "2026-11-21",
    "count": 10,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-22",
@@ -2443,7 +2437,12 @@
    "date": "2026-12-16",
    "count": 0,
    "level": 0
+  },
+  {
+   "date": "2026-12-17",
+   "count": 15,
+   "level": 2
   }
  ],
- "updatedAt": "2026-12-16T09:26:48.257Z"
+ "updatedAt": "2026-12-17T01:42:56.079Z"
 }
