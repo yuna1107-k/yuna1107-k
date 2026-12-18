@@ -4,8 +4,8 @@
   "url": "https://github.com/yuna1107-k"
  },
  "totals": {
-  "contributions": 2500,
-  "commits": 1473,
+  "contributions": 2501,
+  "commits": 1474,
   "pullRequests": 284,
   "issues": 164,
   "reviews": 0,
@@ -14,11 +14,6 @@
   "privateRepos": 43
  },
  "days": [
-  {
-   "date": "2025-12-17",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-18",
    "level": 0,
@@ -1842,7 +1837,12 @@
   {
    "date": "2026-12-17",
    "level": 1,
-   "count": 1
+   "count": 2
+  },
+  {
+   "date": "2026-12-18",
+   "level": 0,
+   "count": 0
   }
  ],
  "repositories": [
@@ -1879,20 +1879,20 @@
    "commits": 16
   },
   {
+   "name": "Algorithm",
+   "url": "https://github.com/yuna1107-k/Algorithm",
+   "isPrivate": false,
+   "language": "C",
+   "color": "#555555",
+   "commits": 9
+  },
+  {
    "name": "yuna1107-k",
    "url": "https://github.com/yuna1107-k/yuna1107-k",
    "isPrivate": false,
    "language": "JavaScript",
    "color": "#f1e05a",
    "commits": 9
-  },
-  {
-   "name": "Algorithm",
-   "url": "https://github.com/yuna1107-k/Algorithm",
-   "isPrivate": false,
-   "language": "C",
-   "color": "#555555",
-   "commits": 8
   },
   {
    "name": "Ring-NFC",
@@ -1945,7 +1945,7 @@
   {
    "name": "C",
    "color": "#555555",
-   "commits": 8
+   "commits": 9
   },
   {
    "name": "C++",
@@ -1953,5 +1953,5 @@
    "commits": 3
   }
  ],
- "updatedAt": "2026-12-17T01:43:00.356Z"
+ "updatedAt": "2026-12-18T00:15:09.341Z"
 }
