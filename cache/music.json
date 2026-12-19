@@ -131,7 +131,7 @@
    "url": "https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7",
    "image": "https://i.scdn.co/image/ab67616100005174d103439250c5eb427e98d844",
    "subtitle": "",
-   "playedAt": "2026-12-17T23:58:54.772Z"
+   "playedAt": "2026-12-18T05:56:44.616Z"
   },
   {
    "uri": "spotify:artist:726WiFmWkohzodUxK3XjHX",
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-19",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-20",
    "count": 0,
@@ -2439,9 +2433,14 @@
   },
   {
    "date": "2026-12-18",
-   "count": 15,
+   "count": 17,
    "level": 2
+  },
+  {
+   "date": "2026-12-19",
+   "count": 0,
+   "level": 0
   }
  ],
- "updatedAt": "2026-12-18T00:15:03.932Z"
+ "updatedAt": "2026-12-19T00:08:04.636Z"
 }
