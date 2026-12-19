@@ -4,12 +4,12 @@
   "url": "https://github.com/yuna1107-k"
  },
  "totals": {
-  "contributions": 2511,
-  "commits": 1474,
+  "contributions": 2547,
+  "commits": 1479,
   "pullRequests": 284,
   "issues": 164,
   "reviews": 0,
-  "private": 2292,
+  "private": 2323,
   "publicRepos": 19,
   "privateRepos": 43
  },
@@ -401,8 +401,8 @@
   },
   {
    "date": "2026-03-06",
-   "level": 1,
-   "count": 3
+   "level": 0,
+   "count": 0
   },
   {
    "date": "2026-03-07",
@@ -472,7 +472,7 @@
   {
    "date": "2026-03-20",
    "level": 1,
-   "count": 2
+   "count": 3
   },
   {
    "date": "2026-03-21",
@@ -527,7 +527,7 @@
   {
    "date": "2026-03-31",
    "level": 1,
-   "count": 6
+   "count": 7
   },
   {
    "date": "2026-04-01",
@@ -597,7 +597,7 @@
   {
    "date": "2026-04-14",
    "level": 1,
-   "count": 10
+   "count": 8
   },
   {
    "date": "2026-04-15",
@@ -777,7 +777,7 @@
   {
    "date": "2026-05-20",
    "level": 1,
-   "count": 4
+   "count": 11
   },
   {
    "date": "2026-05-21",
@@ -857,7 +857,7 @@
   {
    "date": "2026-06-05",
    "level": 1,
-   "count": 9
+   "count": 6
   },
   {
    "date": "2026-06-06",
@@ -1432,7 +1432,7 @@
   {
    "date": "2026-09-28",
    "level": 1,
-   "count": 23
+   "count": 24
   },
   {
    "date": "2026-09-29",
@@ -1441,13 +1441,13 @@
   },
   {
    "date": "2026-09-30",
-   "level": 1,
-   "count": 25
+   "level": 2,
+   "count": 34
   },
   {
    "date": "2026-10-01",
    "level": 1,
-   "count": 10
+   "count": 13
   },
   {
    "date": "2026-10-02",
@@ -1472,7 +1472,7 @@
   {
    "date": "2026-10-06",
    "level": 4,
-   "count": 119
+   "count": 121
   },
   {
    "date": "2026-10-07",
@@ -1481,7 +1481,7 @@
   },
   {
    "date": "2026-10-08",
-   "level": 2,
+   "level": 1,
    "count": 29
   },
   {
@@ -1532,7 +1532,7 @@
   {
    "date": "2026-10-18",
    "level": 1,
-   "count": 6
+   "count": 5
   },
   {
    "date": "2026-10-19",
@@ -1547,7 +1547,7 @@
   {
    "date": "2026-10-21",
    "level": 1,
-   "count": 22
+   "count": 19
   },
   {
    "date": "2026-10-22",
@@ -1561,7 +1561,7 @@
   },
   {
    "date": "2026-10-24",
-   "level": 4,
+   "level": 3,
    "count": 86
   },
   {
@@ -1627,7 +1627,7 @@
   {
    "date": "2026-11-06",
    "level": 4,
-   "count": 113
+   "count": 122
   },
   {
    "date": "2026-11-07",
@@ -1647,7 +1647,7 @@
   {
    "date": "2026-11-10",
    "level": 1,
-   "count": 27
+   "count": 28
   },
   {
    "date": "2026-11-11",
@@ -1727,7 +1727,7 @@
   {
    "date": "2026-11-26",
    "level": 2,
-   "count": 31
+   "count": 34
   },
   {
    "date": "2026-11-27",
@@ -1806,7 +1806,7 @@
   },
   {
    "date": "2026-12-12",
-   "level": 2,
+   "level": 1,
    "count": 30
   },
   {
@@ -1816,7 +1816,7 @@
   },
   {
    "date": "2026-12-14",
-   "level": 2,
+   "level": 1,
    "count": 29
   },
   {
@@ -1841,8 +1841,8 @@
   },
   {
    "date": "2026-12-19",
-   "level": 0,
-   "count": 0
+   "level": 1,
+   "count": 11
   }
  ],
  "repositories": [
@@ -1879,6 +1879,14 @@
    "commits": 16
   },
   {
+   "name": "Public_CrazyClock",
+   "url": "https://github.com/yuna1107-k/Public_CrazyClock",
+   "isPrivate": false,
+   "language": "C++",
+   "color": "#f34b7d",
+   "commits": 10
+  },
+  {
    "name": "Algorithm",
    "url": "https://github.com/yuna1107-k/Algorithm",
    "isPrivate": false,
@@ -1901,14 +1909,6 @@
    "language": "Python",
    "color": "#3572A5",
    "commits": 8
-  },
-  {
-   "name": "Uyatame-CD-Ripping-Tool-UCRT",
-   "url": "https://github.com/uyatame/Uyatame-CD-Ripping-Tool-UCRT",
-   "isPrivate": false,
-   "language": "Kotlin",
-   "color": "#A97BFF",
-   "commits": 6
   }
  ],
  "languages": [
@@ -1920,7 +1920,7 @@
   {
    "name": "Dart",
    "color": "#00B4AB",
-   "commits": 26
+   "commits": 27
   },
   {
    "name": "JavaScript",
@@ -1938,9 +1938,9 @@
    "commits": 20
   },
   {
-   "name": "Kotlin",
-   "color": "#A97BFF",
-   "commits": 11
+   "name": "C++",
+   "color": "#f34b7d",
+   "commits": 10
   },
   {
    "name": "C",
@@ -1948,10 +1948,10 @@
    "commits": 9
   },
   {
-   "name": "C++",
-   "color": "#f34b7d",
-   "commits": 3
+   "name": "Kotlin",
+   "color": "#A97BFF",
+   "commits": 8
   }
  ],
- "updatedAt": "2026-12-19T00:08:09.415Z"
+ "updatedAt": "2026-12-19T23:44:40.101Z"
 }

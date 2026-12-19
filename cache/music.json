@@ -74,6 +74,13 @@
    "image": "https://i.scdn.co/image/ab67616d0000485107fd0feba0f7e8a4d7313f61"
   },
   {
+   "name": "ジェヘナ (feat. 東雲絵名&暁山瑞希&初音ミク)",
+   "url": "https://open.spotify.com/track/2awCzpPU6wBFujVbgHveuv",
+   "artists": "25時、ナイトコードで。",
+   "album": "25時、ナイトコードで。 SEKAI ALBUM vol.2",
+   "image": "https://i.scdn.co/image/ab67616d000048519c66592ef2a821f84b9a3426"
+  },
+  {
    "name": "妄想感傷代償連盟 (feat. 宵崎奏&東雲絵名&初音ミク)",
    "url": "https://open.spotify.com/track/2sJJQc8Jfn3zc73vWa4e88",
    "artists": "25時、ナイトコードで。",
@@ -114,13 +121,6 @@
    "artists": "25時、ナイトコードで。",
    "album": "君の夜をくれ/Iなんです",
    "image": "https://i.scdn.co/image/ab67616d00004851530e4ade42185f7b133c7685"
-  },
-  {
-   "name": "悔やむと書いてミライ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&初音ミク)",
-   "url": "https://open.spotify.com/track/3Ic8LWEJqtJ7XrAylWHosN",
-   "artists": "25時、ナイトコードで。",
-   "album": "悔やむと書いてミライ/携帯恋話/ジャックポットサッドガール",
-   "image": "https://i.scdn.co/image/ab67616d000048518c489aa548f8ad7a4f078abd"
   }
  ],
  "recent": [
@@ -131,7 +131,7 @@
    "url": "https://open.spotify.com/artist/1VMXuPyhNldYomz8ojLKP7",
    "image": "https://i.scdn.co/image/ab67616100005174d103439250c5eb427e98d844",
    "subtitle": "",
-   "playedAt": "2026-12-18T05:56:44.616Z"
+   "playedAt": "2026-12-19T20:33:52.371Z"
   },
   {
    "uri": "spotify:artist:726WiFmWkohzodUxK3XjHX",
@@ -332,12 +332,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-20",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-21",
    "count": 0,
@@ -2044,7 +2038,7 @@
   {
    "date": "2026-10-01",
    "count": 29,
-   "level": 3
+   "level": 2
   },
   {
    "date": "2026-10-02",
@@ -2433,14 +2427,19 @@
   },
   {
    "date": "2026-12-18",
-   "count": 17,
+   "count": 18,
    "level": 2
   },
   {
    "date": "2026-12-19",
    "count": 0,
    "level": 0
+  },
+  {
+   "date": "2026-12-20",
+   "count": 65,
+   "level": 4
   }
  ],
- "updatedAt": "2026-12-19T00:08:04.636Z"
+ "updatedAt": "2026-12-19T23:44:34.652Z"
 }
