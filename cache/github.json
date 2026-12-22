@@ -4,21 +4,16 @@
   "url": "https://github.com/yuna1107-k"
  },
  "totals": {
-  "contributions": 2549,
-  "commits": 1481,
-  "pullRequests": 284,
+  "contributions": 2565,
+  "commits": 1489,
+  "pullRequests": 286,
   "issues": 164,
   "reviews": 0,
-  "private": 2325,
+  "private": 2340,
   "publicRepos": 19,
   "privateRepos": 43
  },
  "days": [
-  {
-   "date": "2025-12-21",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-22",
    "level": 0,
@@ -1796,8 +1791,8 @@
   },
   {
    "date": "2026-12-12",
-   "level": 1,
-   "count": 30
+   "level": 2,
+   "count": 31
   },
   {
    "date": "2026-12-13",
@@ -1827,7 +1822,7 @@
   {
    "date": "2026-12-18",
    "level": 1,
-   "count": 10
+   "count": 11
   },
   {
    "date": "2026-12-19",
@@ -1841,8 +1836,13 @@
   },
   {
    "date": "2026-12-21",
-   "level": 0,
-   "count": 0
+   "level": 1,
+   "count": 6
+  },
+  {
+   "date": "2026-12-22",
+   "level": 1,
+   "count": 8
   }
  ],
  "repositories": [
@@ -1879,20 +1879,20 @@
    "commits": 16
   },
   {
+   "name": "Algorithm",
+   "url": "https://github.com/yuna1107-k/Algorithm",
+   "isPrivate": false,
+   "language": "C",
+   "color": "#555555",
+   "commits": 10
+  },
+  {
    "name": "Public_CrazyClock",
    "url": "https://github.com/yuna1107-k/Public_CrazyClock",
    "isPrivate": false,
    "language": "C++",
    "color": "#f34b7d",
    "commits": 10
-  },
-  {
-   "name": "Algorithm",
-   "url": "https://github.com/yuna1107-k/Algorithm",
-   "isPrivate": false,
-   "language": "C",
-   "color": "#555555",
-   "commits": 9
   },
   {
    "name": "yuna1107-k",
@@ -1945,7 +1945,7 @@
   {
    "name": "C",
    "color": "#555555",
-   "commits": 9
+   "commits": 10
   },
   {
    "name": "Kotlin",
@@ -1953,5 +1953,5 @@
    "commits": 8
   }
  ],
- "updatedAt": "2026-12-21T00:13:48.066Z"
+ "updatedAt": "2026-12-22T02:34:15.934Z"
 }
