@@ -4,8 +4,8 @@
   "url": "https://github.com/yuna1107-k"
  },
  "totals": {
-  "contributions": 2569,
-  "commits": 1493,
+  "contributions": 2570,
+  "commits": 1494,
   "pullRequests": 286,
   "issues": 164,
   "reviews": 0,
@@ -14,11 +14,6 @@
   "privateRepos": 43
  },
  "days": [
-  {
-   "date": "2025-12-23",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-24",
    "level": 0,
@@ -1841,6 +1836,11 @@
   },
   {
    "date": "2026-12-23",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-24",
    "level": 0,
    "count": 0
   }
@@ -1884,7 +1884,7 @@
    "isPrivate": false,
    "language": "C",
    "color": "#555555",
-   "commits": 10
+   "commits": 11
   },
   {
    "name": "Public_CrazyClock",
@@ -1938,6 +1938,11 @@
    "commits": 20
   },
   {
+   "name": "C",
+   "color": "#555555",
+   "commits": 11
+  },
+  {
    "name": "Kotlin",
    "color": "#A97BFF",
    "commits": 11
@@ -1946,12 +1951,7 @@
    "name": "C++",
    "color": "#f34b7d",
    "commits": 10
-  },
-  {
-   "name": "C",
-   "color": "#555555",
-   "commits": 10
   }
  ],
- "updatedAt": "2026-12-23T01:05:04.686Z"
+ "updatedAt": "2026-12-24T01:12:15.245Z"
 }
