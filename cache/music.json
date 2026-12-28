@@ -313,31 +313,9 @@
    "description": "",
    "tracks": 16,
    "createdAt": "2026-12-06T15:45:03Z"
-  },
-  {
-   "name": "孤独の音が聴こえる of 2026.11.27",
-   "url": "https://open.spotify.com/playlist/3WVBEwrLgGNohQr3UPTWfe",
-   "image": "https://mosaic.scdn.co/300/ab67616d00001e0228b535c92629e3c8d20ec242ab67616d00001e0244eea62406e403c589981edaab67616d00001e024e15243573309ac63c5d54b0ab67616d00001e0256b683d6f49422fc9caf10d3",
-   "description": "",
-   "tracks": 50,
-   "createdAt": "2026-11-27T06:40:03Z"
-  },
-  {
-   "name": "Daily Mix 1 of 2026.11.27",
-   "url": "https://open.spotify.com/playlist/1P6jxVBaEQFoLJMbY5E1g4",
-   "image": "https://mosaic.scdn.co/300/ab67616d00001e0252c240a022d3583816d01cbcab67616d00001e0293bee44940d12c191739e469ab67616d00001e0294c2c462f1890104d96c547cab67616d00001e02ce59cf34942e6a18899735bc",
-   "description": "",
-   "tracks": 50,
-   "createdAt": "2026-11-27T04:12:49Z"
   }
  ],
  "days": [
-  {
-   "date": "2025-12-28",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-29",
    "count": 0,
@@ -2201,7 +2179,7 @@
   {
    "date": "2026-11-11",
    "count": 11,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-11-12",
@@ -2430,9 +2408,14 @@
   },
   {
    "date": "2026-12-27",
-   "count": 23,
+   "count": 24,
    "level": 2
+  },
+  {
+   "date": "2026-12-28",
+   "count": 1,
+   "level": 1
   }
  ],
- "updatedAt": "2026-12-27T00:24:14.320Z"
+ "updatedAt": "2026-12-28T00:40:04.438Z"
 }
