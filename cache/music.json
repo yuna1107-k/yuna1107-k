@@ -26,6 +26,11 @@
    "image": "https://i.scdn.co/image/ab67616100005174df7f4304507ebb33c234a2b1"
   },
   {
+   "name": "Hoshimachi Suisei",
+   "url": "https://open.spotify.com/artist/726WiFmWkohzodUxK3XjHX",
+   "image": "https://i.scdn.co/image/ab6761610000517499a7418fd8eb0e7f4039a2ce"
+  },
+  {
    "name": "*Luna",
    "url": "https://open.spotify.com/artist/4vwJe968gHHZzL0or0gSZA",
    "image": "https://i.scdn.co/image/ab676161000051744fa0e60615042c12a05a07ab"
@@ -44,11 +49,6 @@
    "name": "Leo/need",
    "url": "https://open.spotify.com/artist/7CXyP7IN0L3ySUeIQ6Ymu1",
    "image": "https://i.scdn.co/image/ab67616d00001e02c63e9f758f4e8eceadabc3f0"
-  },
-  {
-   "name": "ReoNa",
-   "url": "https://open.spotify.com/artist/2SIBY7Jwq1kYng12Zguo3C",
-   "image": "https://i.scdn.co/image/ab6761610000517477de25d69738750d0909b03b"
   }
  ],
  "tracks": [
@@ -125,6 +125,42 @@
  ],
  "recent": [
   {
+   "uri": "spotify:album:07QHfSSAGQwMtTbHoPDNnZ",
+   "type": "album",
+   "name": "Cereus Cover Collection(セレウスカバーコレクション)",
+   "url": "https://open.spotify.com/album/07QHfSSAGQwMtTbHoPDNnZ",
+   "image": "https://i.scdn.co/image/ab67616d00001e023645fa1e7b3015d2f8c01ab2",
+   "subtitle": "Cereus",
+   "playedAt": "2026-12-28T10:06:41.037Z"
+  },
+  {
+   "uri": "spotify:album:49CqjyyEvZVjojy9zLpYhQ",
+   "type": "single",
+   "name": "だって僕は",
+   "url": "https://open.spotify.com/album/49CqjyyEvZVjojy9zLpYhQ",
+   "image": "https://i.scdn.co/image/ab67616d00001e02845e2d7311fa849fda45d74b",
+   "subtitle": "Hoshimachi Suisei",
+   "playedAt": "2026-12-28T08:17:45.634Z"
+  },
+  {
+   "uri": "spotify:album:1mBitF64U7CZPQW7uEit3z",
+   "type": "album",
+   "name": "新星目録",
+   "url": "https://open.spotify.com/album/1mBitF64U7CZPQW7uEit3z",
+   "image": "https://i.scdn.co/image/ab67616d00001e028c55e4155ad68e18d3816198",
+   "subtitle": "Hoshimachi Suisei",
+   "playedAt": "2026-12-28T07:48:13.825Z"
+  },
+  {
+   "uri": "spotify:album:2Bu3AsS58GFlQHoyL4zBUB",
+   "type": "single",
+   "name": "お守りみたいに君を守って",
+   "url": "https://open.spotify.com/album/2Bu3AsS58GFlQHoyL4zBUB",
+   "image": "https://i.scdn.co/image/ab67616d00001e02034ba813ead83f0f38a41034",
+   "subtitle": "傘村トータ",
+   "playedAt": "2026-12-28T07:17:48.033Z"
+  },
+  {
    "uri": "spotify:album:550o0lO3lPuzdXqLNdVqe5",
    "type": "single",
    "name": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク WORLD LINK ALBUM",
@@ -186,15 +222,6 @@
    "image": "https://mosaic.scdn.co/300/ab6742d3000053b77ee7cf1c5201816712ca2ea5ab67616d00001e0206ba5ca4cfc69a6cf59be478ab67616d00001e02a19652713b50a721360c1775ab67616d00001e02b56ada0ba61d7787fb213f72",
    "subtitle": "yuna1107",
    "playedAt": "2026-12-10T03:37:49.084Z"
-  },
-  {
-   "uri": "spotify:album:49CqjyyEvZVjojy9zLpYhQ",
-   "type": "single",
-   "name": "だって僕は",
-   "url": "https://open.spotify.com/album/49CqjyyEvZVjojy9zLpYhQ",
-   "image": "https://i.scdn.co/image/ab67616d00001e02845e2d7311fa849fda45d74b",
-   "subtitle": "Hoshimachi Suisei",
-   "playedAt": "2026-12-09T10:12:51.384Z"
   },
   {
    "uri": "spotify:playlist:6M6yzhVRSRhSGWWggBGFcH",
@@ -276,33 +303,6 @@
    "image": "https://i.scdn.co/image/ab67616d00001e0233a03c8616ea92a97dbbe82a",
    "subtitle": "",
    "playedAt": "2026-11-30T07:44:23.887Z"
-  },
-  {
-   "uri": "spotify:album:1Adwn9lUqgiHayTBxUIuYo",
-   "type": "album",
-   "name": "My Little Pomodoro (Lofi)",
-   "url": "https://open.spotify.com/album/1Adwn9lUqgiHayTBxUIuYo",
-   "image": "https://i.scdn.co/image/ab67616d00001e02289f233be79c54c84f219fdf",
-   "subtitle": "My Little Pomodoro",
-   "playedAt": "2026-11-30T07:05:19.104Z"
-  },
-  {
-   "uri": "spotify:playlist:4SdYZMNNlXQjSKQoMivQ6e",
-   "type": "playlist",
-   "name": "死にたい時に聞くボカロ🫧",
-   "url": "https://open.spotify.com/playlist/4SdYZMNNlXQjSKQoMivQ6e",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c728437af7889c1b8bf00e969",
-   "subtitle": "𝒞𝒰ℛ𝒮ℰ𝒟 𝒜𝒞𝒞𝒪𝒰𝒩𝒯 ‪𓆩✧︎𓆪",
-   "playedAt": "2026-11-29T10:52:49.324Z"
-  },
-  {
-   "uri": "spotify:album:09htwQsJSoCyo1aelVuXQI",
-   "type": "album",
-   "name": "Crack Up!!!!",
-   "url": "https://open.spotify.com/album/09htwQsJSoCyo1aelVuXQI",
-   "image": "https://i.scdn.co/image/ab67616d00001e02036368743324841509eee6f0",
-   "subtitle": "ROF-MAO",
-   "playedAt": "2026-11-29T01:43:29.242Z"
   }
  ],
  "playlists": [
@@ -316,12 +316,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-29",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2025-12-30",
    "count": 0,
@@ -1974,7 +1968,7 @@
   {
    "date": "2026-10-01",
    "count": 29,
-   "level": 3
+   "level": 2
   },
   {
    "date": "2026-10-02",
@@ -2179,7 +2173,7 @@
   {
    "date": "2026-11-11",
    "count": 11,
-   "level": 2
+   "level": 1
   },
   {
    "date": "2026-11-12",
@@ -2389,7 +2383,7 @@
   {
    "date": "2026-12-23",
    "count": 29,
-   "level": 3
+   "level": 2
   },
   {
    "date": "2026-12-24",
@@ -2413,9 +2407,14 @@
   },
   {
    "date": "2026-12-28",
-   "count": 1,
-   "level": 1
+   "count": 44,
+   "level": 3
+  },
+  {
+   "date": "2026-12-29",
+   "count": 0,
+   "level": 0
   }
  ],
- "updatedAt": "2026-12-28T00:40:04.438Z"
+ "updatedAt": "2026-12-29T03:29:33.835Z"
 }
