@@ -4,21 +4,16 @@
   "url": "https://github.com/yuna1107-k"
  },
  "totals": {
-  "contributions": 2591,
-  "commits": 1494,
+  "contributions": 2630,
+  "commits": 1524,
   "pullRequests": 286,
   "issues": 164,
   "reviews": 0,
-  "private": 2362,
+  "private": 2401,
   "publicRepos": 19,
   "privateRepos": 44
  },
  "days": [
-  {
-   "date": "2025-12-31",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2026-01-01",
    "level": 0,
@@ -1772,7 +1767,7 @@
   {
    "date": "2026-12-17",
    "level": 1,
-   "count": 2
+   "count": 3
   },
   {
    "date": "2026-12-18",
@@ -1797,7 +1792,7 @@
   {
    "date": "2026-12-22",
    "level": 1,
-   "count": 9
+   "count": 10
   },
   {
    "date": "2026-12-23",
@@ -1822,7 +1817,7 @@
   {
    "date": "2026-12-27",
    "level": 1,
-   "count": 3
+   "count": 5
   },
   {
    "date": "2026-12-28",
@@ -1841,6 +1836,11 @@
   },
   {
    "date": "2026-12-31",
+   "level": 2,
+   "count": 35
+  },
+  {
+   "date": "2027-01-01",
    "level": 0,
    "count": 0
   }
@@ -1953,5 +1953,5 @@
    "commits": 10
   }
  ],
- "updatedAt": "2026-12-31T01:31:23.105Z"
+ "updatedAt": "2027-01-01T01:48:17.705Z"
 }
