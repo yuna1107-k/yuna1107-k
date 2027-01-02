@@ -67,20 +67,6 @@
    "image": "https://i.scdn.co/image/ab67616d000048513c340cb5f99c42267289f43f"
   },
   {
-   "name": "限りなく灰色へ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&鏡音リン)",
-   "url": "https://open.spotify.com/track/2kvYOzDQ8BZ9t0w3XU2Qpi",
-   "artists": "25時、ナイトコードで。",
-   "album": "限りなく灰色へ/アイディスマイル",
-   "image": "https://i.scdn.co/image/ab67616d0000485107fd0feba0f7e8a4d7313f61"
-  },
-  {
-   "name": "バグ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&鏡音レン)",
-   "url": "https://open.spotify.com/track/3Lu59KjuBy96vEaMBgGPud",
-   "artists": "25時、ナイトコードで。",
-   "album": "ノマド/バグ",
-   "image": "https://i.scdn.co/image/ab67616d000048513840034ed980d289c96ac9eb"
-  },
-  {
    "name": "演劇 (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&巡音ルカ)",
    "url": "https://open.spotify.com/track/2JXRsmp3NSW99Rvp2dcb7B",
    "artists": "25時、ナイトコードで。",
@@ -95,18 +81,11 @@
    "image": "https://i.scdn.co/image/ab67616d000048519c66592ef2a821f84b9a3426"
   },
   {
-   "name": "君の夜をくれ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&巡音ルカ)",
-   "url": "https://open.spotify.com/track/2vHBuAazYaiRSx9fTdb575",
+   "name": "限りなく灰色へ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&鏡音リン)",
+   "url": "https://open.spotify.com/track/2kvYOzDQ8BZ9t0w3XU2Qpi",
    "artists": "25時、ナイトコードで。",
-   "album": "君の夜をくれ/Iなんです",
-   "image": "https://i.scdn.co/image/ab67616d00004851530e4ade42185f7b133c7685"
-  },
-  {
-   "name": "命に嫌われている (feat. 宵崎奏&初音ミク)",
-   "url": "https://open.spotify.com/track/71vocCqxW3XmuFaiUmLbPo",
-   "artists": "25時、ナイトコードで。",
-   "album": "25時、ナイトコードで。 SEKAI ALBUM vol.1",
-   "image": "https://i.scdn.co/image/ab67616d00004851c0427faf8898712182a84a06"
+   "album": "限りなく灰色へ/アイディスマイル",
+   "image": "https://i.scdn.co/image/ab67616d0000485107fd0feba0f7e8a4d7313f61"
   },
   {
    "name": "その絵の名前は (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&初音ミク)",
@@ -121,6 +100,27 @@
    "artists": "Hoshimachi Suisei",
    "album": "だって僕は",
    "image": "https://i.scdn.co/image/ab67616d00004851845e2d7311fa849fda45d74b"
+  },
+  {
+   "name": "ジャックポットサッドガール (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&初音ミク)",
+   "url": "https://open.spotify.com/track/2ZnKbqVmnN17pyBLv4YCoM",
+   "artists": "25時、ナイトコードで。",
+   "album": "悔やむと書いてミライ/携帯恋話/ジャックポットサッドガール",
+   "image": "https://i.scdn.co/image/ab67616d000048518c489aa548f8ad7a4f078abd"
+  },
+  {
+   "name": "君の夜をくれ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&巡音ルカ)",
+   "url": "https://open.spotify.com/track/2vHBuAazYaiRSx9fTdb575",
+   "artists": "25時、ナイトコードで。",
+   "album": "君の夜をくれ/Iなんです",
+   "image": "https://i.scdn.co/image/ab67616d00004851530e4ade42185f7b133c7685"
+  },
+  {
+   "name": "ノンブレス・オブリージュ (feat. 宵崎奏&朝比奈まふゆ&東雲絵名&暁山瑞希&初音ミク)",
+   "url": "https://open.spotify.com/track/3B5UZkrxc4i2RbnLMyTgMR",
+   "artists": "25時、ナイトコードで。",
+   "album": "25時、ナイトコードで。 SEKAI ALBUM vol.2",
+   "image": "https://i.scdn.co/image/ab67616d000048519c66592ef2a821f84b9a3426"
   }
  ],
  "recent": [
@@ -316,12 +316,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-01-02",
-   "count": 0,
-   "level": 0,
-   "noData": true
-  },
   {
    "date": "2026-01-03",
    "count": 0,
@@ -2409,9 +2403,14 @@
   },
   {
    "date": "2027-01-01",
-   "count": 3,
+   "count": 4,
    "level": 1
+  },
+  {
+   "date": "2027-01-02",
+   "count": 0,
+   "level": 0
   }
  ],
- "updatedAt": "2027-01-01T01:48:12.955Z"
+ "updatedAt": "2027-01-02T01:49:53.863Z"
 }
